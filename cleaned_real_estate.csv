@@ -1,0 +1,1001 @@
+city,locality,bedrooms,bathrooms,sqft_living,sqft_lot,floors,year_built,year_renovated,property_type,parking,facing,lift,furnishing,nearby_schools,nearby_hospitals,society,balcony,garden,price,price_per_sqft
+Mumbai,Andheri,3,2,2128,3321,3,1963,1973,Independent House,0,North,Yes,Furnished,3,4,Andheri Heights,1,No,25921000,12180.921052631578
+Delhi,Vasant Kunj,5,3,353,3018,3,2004,2013,Villa,1,South,No,Furnished,1,3,Vasant Kunj Heights,2,No,4035000,11430.59490084986
+Pune,Viman Nagar,1,4,4692,5764,2,1960,1996,Villa,1,North,Yes,Unfurnished,3,2,Viman Nagar Heights,1,Yes,40182000,8563.938618925831
+Chennai,Adyar,4,3,1632,7747,2,1976,2017,Villa,0,South,Yes,Furnished,7,3,Adyar Enclave,1,No,13501000,8272.671568627451
+Mumbai,Bandra,1,3,3586,5829,1,1977,2012,Villa,1,West,No,Unfurnished,7,1,Bandra Enclave,1,Yes,43257000,12062.744004461796
+Pune,Aundh,3,4,3571,6586,1,1967,1998,Independent House,0,North,Yes,Furnished,10,1,Aundh Villa,0,No,30743500,8609.21310557267
+Chennai,Perambur,4,3,4832,4976,3,1964,2006,Villa,2,North,No,Semi-Furnished,2,3,Perambur Heights,2,Yes,39086000,8088.990066225166
+Pune,Kothrud,3,2,1552,7728,1,2019,0,Villa,3,North,Yes,Semi-Furnished,4,1,Kothrud Heights,1,Yes,13512000,8706.185567010309
+Mumbai,Borivali,1,2,1351,9188,3,1971,1986,Independent House,1,South,No,Semi-Furnished,10,5,Borivali Enclave,3,No,16427000,12159.141376757958
+Mumbai,Bandra,2,1,3069,3291,3,2020,2020,Apartment,0,North,Yes,Furnished,1,0,Bandra Enclave,0,Yes,37168000,12110.785272075595
+Bengaluru,MG Road,2,2,4977,9747,2,1981,2010,Independent House,1,North,Yes,Unfurnished,6,2,MG Road Villa,3,No,45063000,9054.249547920434
+Mumbai,Andheri,1,4,3079,9687,1,1981,1992,Apartment,3,South,No,Furnished,4,3,Andheri Residency,0,No,37213000,12086.066904839234
+Pune,Kothrud,1,1,1064,4986,1,2002,2016,Independent House,1,West,Yes,Furnished,6,0,Kothrud Villa,2,No,9274000,8716.165413533834
+Bengaluru,MG Road,5,4,1568,4729,2,1977,1979,Builder Floor,2,North,Yes,Unfurnished,7,4,MG Road Residency,0,Yes,14597000,9309.311224489797
+Delhi,Dwarka,5,1,2226,5583,1,2022,2022,Builder Floor,0,West,No,Semi-Furnished,3,5,Dwarka Enclave,1,No,22575000,10141.509433962265
+Chennai,Velachery,3,4,2890,9099,1,1951,2008,Builder Floor,0,South,No,Furnished,5,0,Velachery Residency,2,No,23515000,8136.678200692041
+Delhi,Vasant Kunj,5,3,4633,4747,3,2020,2021,Builder Floor,1,East,Yes,Furnished,8,1,Vasant Kunj Enclave,2,Yes,46910000,10125.188862508094
+Bengaluru,Koramangala,3,4,2357,9823,1,1961,2014,Villa,0,North,No,Furnished,10,2,Koramangala Residency,3,No,21623000,9173.949936359779
+Pune,Kothrud,1,1,1521,2161,2,2024,2025,Apartment,3,South,Yes,Semi-Furnished,5,0,Kothrud Enclave,1,Yes,13138500,8638.067061143984
+Mumbai,Juhu,5,4,1566,5494,1,1972,1997,Builder Floor,1,East,No,Unfurnished,3,2,Juhu Residency,0,No,19182000,12249.04214559387
+Mumbai,Borivali,2,2,4070,6984,2,1979,1992,Builder Floor,1,West,No,Semi-Furnished,1,2,Borivali Enclave,3,No,49085000,12060.19656019656
+Mumbai,Andheri,3,2,2474,2837,1,2005,2015,Villa,3,North,No,Unfurnished,3,2,Andheri Heights,3,Yes,30013000,12131.36620856912
+Pune,Aundh,2,3,3833,4456,3,1992,2011,Builder Floor,2,East,No,Semi-Furnished,6,5,Aundh Enclave,1,Yes,32895500,8582.181059222541
+Chennai,Anna Nagar,2,3,3626,8164,1,1988,2005,Apartment,3,East,No,Semi-Furnished,7,5,Anna Nagar Residency,3,Yes,29313000,8084.1147269718695
+Mumbai,Juhu,5,3,1065,4963,3,1989,2002,Apartment,1,North,Yes,Furnished,7,4,Juhu Heights,3,No,13325000,12511.737089201877
+Pune,Hinjewadi,4,4,3573,5621,1,1950,1962,Independent House,1,South,No,Furnished,8,1,Hinjewadi Heights,3,Yes,30880500,8642.737195633921
+Chennai,Perambur,5,3,3925,8993,3,2014,2019,Independent House,1,West,No,Semi-Furnished,3,5,Perambur Enclave,3,Yes,31895000,8126.114649681529
+Bengaluru,MG Road,1,3,2220,4495,2,1990,2023,Builder Floor,1,South,Yes,Semi-Furnished,2,5,MG Road Residency,0,No,20185000,9092.342342342343
+Chennai,Adyar,5,4,3706,4266,1,2003,2014,Builder Floor,3,West,Yes,Semi-Furnished,4,3,Adyar Villa,1,No,30078000,8116.028062601187
+Delhi,Saket,4,4,537,6958,2,2001,2023,Apartment,3,South,Yes,Semi-Furnished,9,4,Saket Heights,0,No,5755000,10716.945996275605
+Delhi,Vasant Kunj,2,1,2431,5586,2,1977,2005,Villa,2,West,No,Semi-Furnished,4,0,Vasant Kunj Villa,0,Yes,24530000,10090.497737556561
+Bengaluru,Koramangala,1,1,554,4655,1,1952,1970,Apartment,1,West,Yes,Unfurnished,3,3,Koramangala Enclave,2,Yes,5191000,9370.036101083033
+Pune,Aundh,1,2,2848,3783,3,1953,1991,Independent House,3,South,Yes,Unfurnished,10,1,Aundh Heights,2,Yes,24483000,8596.558988764045
+Pune,Kothrud,3,4,3335,3949,3,1993,0,Independent House,3,North,No,Semi-Furnished,10,3,Kothrud Residency,3,Yes,28772500,8627.43628185907
+Pune,Viman Nagar,5,4,4108,7726,3,2025,2025,Villa,1,North,No,Semi-Furnished,3,3,Viman Nagar Villa,2,Yes,35428000,8624.14800389484
+Chennai,Adyar,2,4,2037,4993,2,1993,2009,Villa,0,South,Yes,Furnished,6,3,Adyar Residency,3,No,16701000,8198.821796759941
+Chennai,T Nagar,1,3,2115,5477,3,1981,1999,Villa,3,East,No,Unfurnished,8,2,T Nagar Enclave,3,No,17165000,8115.839243498818
+Bengaluru,Indiranagar,2,1,1877,4511,1,2018,2019,Apartment,1,West,No,Unfurnished,9,4,Indiranagar Enclave,0,Yes,17093000,9106.553010122536
+Bengaluru,Koramangala,3,2,2776,2941,3,2018,2019,Villa,0,North,No,Unfurnished,2,5,Koramangala Villa,0,Yes,25304000,9115.273775216137
+Pune,Viman Nagar,4,4,3908,6749,1,1956,1987,Independent House,0,North,No,Semi-Furnished,1,4,Viman Nagar Heights,1,Yes,33623000,8603.633572159673
+Pune,Viman Nagar,1,2,1270,8138,3,1978,2010,Independent House,3,West,No,Unfurnished,6,2,Viman Nagar Heights,0,Yes,11015000,8673.228346456694
+Delhi,Saket,1,2,2264,3737,3,1959,1978,Builder Floor,3,West,No,Semi-Furnished,0,1,Saket Enclave,2,No,22840000,10088.33922261484
+Mumbai,Bandra,3,2,3782,4772,3,1978,2018,Apartment,2,South,Yes,Furnished,2,2,Bandra Enclave,3,Yes,45849000,12122.95081967213
+Chennai,Adyar,4,3,4399,8872,2,2006,2007,Builder Floor,3,East,No,Furnished,1,1,Adyar Heights,2,Yes,35677000,8110.252330075017
+Delhi,Vasant Kunj,5,4,2578,4114,3,2005,2024,Independent House,0,West,No,Semi-Furnished,5,2,Vasant Kunj Heights,1,No,26225000,10172.614429790536
+Chennai,Anna Nagar,3,4,4806,5156,2,1961,2000,Villa,2,North,No,Unfurnished,0,5,Anna Nagar Villa,3,Yes,38853000,8084.269662921349
+Delhi,Lajpat Nagar,3,4,3921,4393,1,1984,2018,Apartment,2,West,No,Furnished,0,5,Lajpat Nagar Residency,1,No,39590000,10096.914052537619
+Pune,Kothrud,5,4,1063,4794,1,2009,2011,Apartment,3,East,No,Semi-Furnished,7,3,Kothrud Residency,3,Yes,9520500,8956.255879586077
+Chennai,Velachery,5,2,871,5447,2,1993,2024,Villa,0,East,No,Unfurnished,9,5,Velachery Villa,1,No,7333000,8419.05855338691
+Pune,Baner,3,3,4821,9322,2,2008,2017,Apartment,1,West,Yes,Semi-Furnished,0,2,Baner Villa,3,No,41328500,8572.599045841112
+Delhi,Vasant Kunj,1,2,4414,9298,2,1962,2017,Builder Floor,3,North,Yes,Semi-Furnished,10,1,Vasant Kunj Heights,3,No,44360000,10049.841413683733
+Bengaluru,HSR Layout,4,1,2991,8565,3,1998,2007,Independent House,0,North,Yes,Unfurnished,10,2,HSR Layout Residency,0,No,27234000,9105.31594784353
+Mumbai,Andheri,4,2,2753,3040,1,1991,1993,Villa,2,East,No,Furnished,3,4,Andheri Villa,1,Yes,33456000,12152.560842717035
+Delhi,Dwarka,5,4,2272,6398,3,1968,1981,Independent House,2,West,No,Unfurnished,0,3,Dwarka Enclave,1,Yes,23215000,10217.86971830986
+Chennai,Adyar,5,3,3775,9480,2,2008,2016,Apartment,3,West,Yes,Furnished,6,4,Adyar Enclave,2,No,30710000,8135.099337748345
+Mumbai,Borivali,3,1,4936,5387,3,2013,2025,Villa,1,East,Yes,Unfurnished,3,4,Borivali Enclave,1,Yes,59562000,12066.855753646678
+Mumbai,Juhu,4,1,3288,9337,1,1961,1997,Villa,3,South,Yes,Furnished,8,2,Juhu Enclave,1,No,39821000,12111.009732360097
+Chennai,Adyar,3,1,4136,4802,1,1978,2020,Independent House,2,North,No,Furnished,4,4,Adyar Heights,3,No,33408000,8077.369439071566
+Bengaluru,HSR Layout,4,3,1187,5067,2,1953,2023,Villa,1,North,No,Unfurnished,4,5,HSR Layout Villa,0,Yes,11063000,9320.134793597304
+Mumbai,Andheri,3,4,1251,2893,1,2018,2019,Independent House,3,East,No,Unfurnished,2,3,Andheri Heights,3,No,15347000,12267.785771382894
+Bengaluru,Whitefield,3,2,3932,7624,1,1996,1998,Villa,2,North,No,Semi-Furnished,3,0,Whitefield Villa,0,Yes,35668000,9071.21057985758
+Pune,Kothrud,1,3,2295,3376,3,1976,1979,Apartment,1,South,No,Furnished,9,0,Kothrud Enclave,1,Yes,19847500,8648.148148148148
+Pune,Viman Nagar,2,1,511,2720,1,1995,2009,Villa,0,South,No,Furnished,2,5,Viman Nagar Villa,0,Yes,4618500,9038.160469667318
+Chennai,Anna Nagar,3,1,4002,8179,1,1955,2020,Villa,3,North,Yes,Semi-Furnished,6,3,Anna Nagar Heights,3,No,32286000,8067.466266866567
+Mumbai,Andheri,3,2,838,2955,2,2024,2025,Villa,3,East,No,Unfurnished,9,3,Andheri Heights,0,Yes,10356000,12357.99522673031
+Chennai,Anna Nagar,2,4,3076,9904,2,2001,2013,Builder Floor,2,West,No,Unfurnished,4,2,Anna Nagar Residency,3,Yes,24963000,8115.409622886866
+Mumbai,Andheri,1,4,1091,7246,1,2021,0,Villa,0,West,No,Unfurnished,6,5,Andheri Heights,2,No,13312000,12201.649862511458
+Bengaluru,Whitefield,5,2,1567,9517,1,1963,2006,Villa,0,East,Yes,Semi-Furnished,8,4,Whitefield Heights,2,Yes,14538000,9277.600510529675
+Delhi,Saket,3,3,3175,3275,1,1968,2003,Independent House,0,South,Yes,Furnished,8,1,Saket Villa,3,No,32155000,10127.55905511811
+Bengaluru,Koramangala,3,3,2957,9370,3,1960,1965,Apartment,1,North,Yes,Semi-Furnished,7,5,Koramangala Villa,3,No,26983000,9125.126817720662
+Chennai,Adyar,2,1,3127,6698,1,1986,2022,Independent House,2,North,Yes,Semi-Furnished,9,0,Adyar Heights,1,No,25206000,8060.761112887752
+Delhi,Rohini,3,3,2987,4019,1,2013,2023,Independent House,1,South,No,Unfurnished,3,4,Rohini Enclave,0,No,30130000,10087.04385671242
+Mumbai,Borivali,1,4,937,6116,3,2004,2021,Independent House,3,East,Yes,Semi-Furnished,0,2,Borivali Residency,3,No,11544000,12320.17075773746
+Mumbai,Borivali,1,2,3869,8743,2,2017,2017,Independent House,2,East,Yes,Semi-Furnished,2,0,Borivali Heights,1,No,46618000,12049.108296717499
+Bengaluru,Koramangala,2,1,1499,5742,1,1972,2009,Apartment,0,South,No,Semi-Furnished,9,4,Koramangala Villa,2,No,13671000,9120.080053368913
+Delhi,Vasant Kunj,1,4,3922,9144,2,1985,2021,Builder Floor,2,North,No,Semi-Furnished,7,0,Vasant Kunj Heights,2,No,39460000,10061.193268740439
+Mumbai,Andheri,5,4,4090,8894,3,1955,2011,Apartment,2,West,Yes,Furnished,7,0,Andheri Enclave,0,Yes,49660000,12141.809290953544
+Mumbai,Bandra,4,4,4593,8925,3,1970,1992,Villa,2,West,No,Semi-Furnished,10,4,Bandra Heights,2,Yes,55576000,12100.152405834966
+Bengaluru,Whitefield,5,4,2627,4741,3,1969,1989,Builder Floor,1,East,No,Unfurnished,10,3,Whitefield Residency,0,No,24073000,9163.684811572135
+Pune,Baner,3,2,4612,5427,3,2004,2019,Villa,0,East,No,Furnished,3,2,Baner Villa,1,Yes,39612000,8588.89852558543
+Delhi,Rohini,1,3,1128,9495,3,2017,0,Villa,1,West,Yes,Furnished,2,5,Rohini Residency,3,Yes,11675000,10350.17730496454
+Chennai,Adyar,2,4,2634,8847,3,2007,2013,Apartment,2,West,Yes,Semi-Furnished,10,4,Adyar Villa,3,No,21422000,8132.87775246773
+Chennai,Perambur,5,4,1627,4948,3,1967,2021,Villa,0,West,No,Unfurnished,1,5,Perambur Heights,2,Yes,13526000,8313.460356484327
+Delhi,Saket,4,2,3883,4684,1,2007,2017,Builder Floor,3,North,No,Unfurnished,5,1,Saket Villa,0,No,39110000,10072.109193922224
+Delhi,Dwarka,3,1,3046,9578,1,1967,1968,Villa,3,South,No,Semi-Furnished,9,0,Dwarka Heights,0,No,30660000,10065.659881812213
+Delhi,Rohini,5,4,1210,5980,1,1988,1994,Builder Floor,1,West,No,Furnished,1,3,Rohini Heights,1,Yes,12630000,10438.01652892562
+Bengaluru,MG Road,1,3,2270,6994,2,1973,2014,Builder Floor,2,North,Yes,Semi-Furnished,7,0,MG Road Villa,2,No,20665000,9103.52422907489
+Mumbai,Juhu,1,3,2275,8329,3,1963,2004,Apartment,0,East,No,Unfurnished,2,5,Juhu Villa,3,Yes,27595000,12129.670329670329
+Delhi,Dwarka,4,1,2703,4404,1,1975,1976,Villa,2,West,No,Semi-Furnished,0,5,Dwarka Residency,2,No,27310000,10103.588605253422
+Mumbai,Juhu,3,1,3314,6943,2,2006,2017,Villa,1,West,No,Semi-Furnished,8,2,Juhu Heights,3,Yes,40083000,12095.051297525648
+Chennai,Perambur,2,3,2931,3821,1,1991,2008,Villa,3,West,Yes,Unfurnished,7,2,Perambur Villa,0,No,23683000,8080.177413851928
+Pune,Baner,3,1,914,7619,2,2015,2025,Apartment,0,South,No,Furnished,2,0,Baner Residency,2,No,8094000,8855.579868708972
+Chennai,Perambur,1,2,3985,7073,2,2006,2007,Apartment,2,West,No,Unfurnished,4,1,Perambur Heights,0,Yes,32080000,8050.188205771644
+Chennai,Perambur,4,1,2444,8842,2,2007,2012,Villa,3,South,Yes,Furnished,1,3,Perambur Residency,3,Yes,20017000,8190.261865793781
+Bengaluru,Indiranagar,1,3,2757,9781,1,1972,2021,Villa,1,North,Yes,Furnished,3,3,Indiranagar Heights,2,No,25103000,9105.186797243381
+Chennai,Perambur,2,1,838,5955,2,2011,2023,Independent House,0,South,No,Unfurnished,1,3,Perambur Villa,2,Yes,6954000,8298.329355608592
+Pune,Aundh,2,2,3844,8013,1,1965,1997,Apartment,2,South,Yes,Semi-Furnished,3,2,Aundh Enclave,0,No,32879000,8553.329864724246
+Delhi,Lajpat Nagar,3,2,2780,7863,3,1961,2024,Apartment,1,South,No,Unfurnished,0,0,Lajpat Nagar Heights,0,No,28070000,10097.122302158274
+Delhi,Lajpat Nagar,4,1,4379,9566,3,1987,2005,Independent House,1,West,No,Semi-Furnished,1,5,Lajpat Nagar Heights,1,No,44095000,10069.650605160996
+Chennai,Anna Nagar,4,2,3086,8105,1,1990,2009,Villa,3,South,No,Unfurnished,8,0,Anna Nagar Enclave,1,No,24983000,8095.5930006480885
+Mumbai,Juhu,4,2,1454,3090,1,1987,2010,Independent House,1,South,No,Unfurnished,5,1,Juhu Residency,3,No,17773000,12223.521320495185
+Chennai,Adyar,4,1,1037,7529,3,2008,2014,Apartment,2,North,Yes,Semi-Furnished,7,4,Adyar Villa,2,Yes,8691000,8380.906460945034
+Mumbai,Borivali,2,3,3296,9603,2,1996,1996,Independent House,0,South,No,Unfurnished,4,0,Borivali Villa,3,No,39827000,12083.434466019418
+Pune,Aundh,1,2,1092,7595,2,1993,2015,Apartment,1,West,Yes,Furnished,0,1,Aundh Enclave,3,No,9577000,8770.14652014652
+Delhi,Lajpat Nagar,5,2,2986,8058,2,1970,1994,Villa,2,West,No,Semi-Furnished,0,2,Lajpat Nagar Enclave,0,No,30210000,10117.213663764232
+Pune,Viman Nagar,1,4,2475,7895,3,2023,2023,Builder Floor,3,South,No,Furnished,10,1,Viman Nagar Heights,0,Yes,21392500,8643.434343434343
+Mumbai,Borivali,3,4,1540,8355,3,1976,2001,Independent House,0,South,Yes,Unfurnished,5,5,Borivali Villa,3,No,18880000,12259.74025974026
+Delhi,Vasant Kunj,5,3,4775,7727,3,1983,2021,Independent House,1,South,No,Unfurnished,4,1,Vasant Kunj Enclave,2,Yes,48230000,10100.523560209424
+Chennai,Adyar,4,3,4891,7181,2,1965,2000,Independent House,3,East,Yes,Semi-Furnished,0,2,Adyar Heights,2,No,39513000,8078.716008996115
+Bengaluru,MG Road,2,2,4712,6983,3,1984,1991,Builder Floor,1,South,Yes,Unfurnished,8,1,MG Road Residency,0,Yes,42703000,9062.606112054329
+Chennai,Adyar,4,1,1426,1560,3,1970,1995,Independent House,3,South,No,Semi-Furnished,4,5,Adyar Heights,0,Yes,11748000,8238.42917251052
+Pune,Kothrud,2,4,1740,2385,2,2013,2014,Villa,0,North,No,Unfurnished,9,0,Kothrud Enclave,2,No,15080000,8666.666666666666
+Pune,Aundh,4,2,4430,8314,2,1974,2024,Builder Floor,2,South,No,Unfurnished,4,5,Aundh Residency,0,No,37955000,8567.720090293455
+Bengaluru,HSR Layout,2,2,3621,7174,3,1991,1995,Independent House,0,South,Yes,Semi-Furnished,5,1,HSR Layout Heights,2,No,32864000,9075.945871306269
+Delhi,Vasant Kunj,3,3,2773,7594,3,2023,0,Villa,2,South,Yes,Unfurnished,1,3,Vasant Kunj Enclave,1,No,28070000,10122.61089073206
+Pune,Viman Nagar,1,3,3310,8395,1,1978,1985,Independent House,1,West,No,Semi-Furnished,8,3,Viman Nagar Residency,1,Yes,28360000,8567.97583081571
+Pune,Baner,5,3,939,2827,1,2020,2023,Apartment,1,South,No,Unfurnished,7,0,Baner Residency,3,Yes,8436500,8984.558040468584
+Pune,Baner,1,4,1380,9839,2,2008,2025,Builder Floor,3,East,Yes,Semi-Furnished,4,0,Baner Residency,0,Yes,12015000,8706.521739130434
+Chennai,Adyar,1,1,865,8649,1,1986,2011,Apartment,1,West,No,Semi-Furnished,7,3,Adyar Villa,0,Yes,7070000,8173.410404624277
+Bengaluru,Whitefield,2,4,4632,5725,3,1978,0,Builder Floor,2,West,No,Unfurnished,6,1,Whitefield Residency,3,No,42013000,9070.164075993092
+Delhi,Saket,2,1,563,7481,3,1952,1981,Apartment,0,North,Yes,Semi-Furnished,9,5,Saket Heights,1,Yes,5910000,10497.335701598578
+Chennai,Anna Nagar,2,2,762,3107,3,1987,2000,Villa,2,South,No,Furnished,10,4,Anna Nagar Residency,3,No,6436000,8446.194225721785
+Bengaluru,Whitefield,5,2,3799,8402,2,1956,1999,Independent House,2,West,No,Furnished,4,3,Whitefield Residency,3,Yes,34711000,9136.878125822584
+Delhi,Saket,2,4,772,7583,2,2021,2024,Apartment,3,South,No,Furnished,5,5,Saket Heights,3,No,8100000,10492.227979274612
+Mumbai,Powai,2,1,2499,5638,3,1955,1963,Apartment,1,West,Yes,Semi-Furnished,4,0,Powai Residency,1,Yes,30268000,12112.044817927172
+Chennai,Velachery,5,2,3549,5559,3,1991,2008,Independent House,3,East,No,Semi-Furnished,5,4,Velachery Villa,3,Yes,28857000,8131.022823330516
+Chennai,Adyar,2,3,2863,6303,1,2022,2022,Apartment,0,East,No,Semi-Furnished,2,1,Adyar Enclave,1,No,23129000,8078.5888927698215
+Pune,Hinjewadi,4,3,2408,8711,2,2012,2018,Apartment,2,South,Yes,Unfurnished,8,3,Hinjewadi Residency,0,Yes,20873000,8668.189368770763
+Mumbai,Andheri,1,4,1426,5267,1,1969,0,Apartment,3,East,Yes,Unfurnished,10,5,Andheri Villa,3,Yes,17422000,12217.391304347826
+Mumbai,Powai,5,4,397,721,3,1985,2018,Villa,0,West,Yes,Furnished,1,4,Powai Residency,1,Yes,5359000,13498.740554156171
+Pune,Aundh,3,3,2489,9051,2,1960,2006,Independent House,3,South,Yes,Semi-Furnished,10,0,Aundh Heights,0,No,21461500,8622.539172358376
+Chennai,Anna Nagar,5,4,759,963,3,1971,1975,Independent House,3,East,Yes,Unfurnished,0,1,Anna Nagar Residency,3,No,6572000,8658.761528326746
+Mumbai,Andheri,3,1,1769,9427,2,1952,1977,Apartment,3,North,No,Furnished,9,1,Andheri Villa,2,No,21553000,12183.719615602035
+Delhi,Dwarka,5,3,739,2389,2,1979,1982,Villa,3,East,Yes,Unfurnished,4,3,Dwarka Villa,1,No,7810000,10568.335588633288
+Pune,Baner,4,2,3413,4165,3,1987,2001,Builder Floor,0,East,Yes,Semi-Furnished,10,1,Baner Villa,2,No,29385500,8609.8740111339
+Mumbai,Andheri,1,3,3943,6941,2,1963,1978,Builder Floor,1,West,No,Unfurnished,8,4,Andheri Villa,0,Yes,47546000,12058.331219883337
+Mumbai,Juhu,5,1,2957,6162,1,1987,2012,Independent House,0,South,Yes,Unfurnished,6,1,Juhu Residency,2,No,35839000,12120.05410889415
+Bengaluru,MG Road,2,1,1669,8840,2,2003,2011,Independent House,0,East,No,Furnished,10,3,MG Road Residency,3,Yes,15361000,9203.714799281006
+Delhi,Saket,1,4,3021,9965,3,1998,2022,Villa,3,East,No,Unfurnished,9,1,Saket Enclave,2,Yes,30520000,10102.615028136379
+Chennai,Adyar,2,4,2914,5351,3,2012,2020,Apartment,2,West,No,Semi-Furnished,5,0,Adyar Residency,1,Yes,23657000,8118.393960192176
+Chennai,Velachery,4,3,866,7619,3,2013,2014,Villa,1,East,Yes,Unfurnished,6,3,Velachery Heights,3,No,7348000,8484.988452655889
+Pune,Baner,5,4,4753,5104,2,2018,2018,Builder Floor,1,East,Yes,Unfurnished,9,0,Baner Villa,2,No,40865500,8597.832947612034
+Mumbai,Andheri,1,3,2118,6351,3,2016,2023,Apartment,3,East,No,Semi-Furnished,10,4,Andheri Residency,2,Yes,25696000,12132.200188857412
+Chennai,T Nagar,3,4,1003,2954,3,1968,1989,Villa,2,West,Yes,Unfurnished,7,2,T Nagar Villa,0,No,8379000,8353.938185443669
+Chennai,Adyar,1,3,666,2601,1,1993,1998,Apartment,1,South,Yes,Semi-Furnished,8,3,Adyar Villa,1,No,5528000,8300.3003003003
+Delhi,Rohini,4,4,539,3821,2,2025,2025,Independent House,0,South,Yes,Semi-Furnished,1,4,Rohini Heights,1,No,5790000,10742.115027829313
+Bengaluru,Koramangala,4,1,2449,7993,2,2017,2021,Independent House,3,North,No,Semi-Furnished,7,4,Koramangala Residency,2,Yes,22391000,9142.915475704369
+Delhi,Saket,1,2,2801,3809,1,1997,2018,Apartment,3,West,Yes,Unfurnished,6,3,Saket Residency,3,Yes,28260000,10089.25383791503
+Pune,Hinjewadi,4,3,1449,4564,2,2007,2025,Builder Floor,2,North,No,Furnished,3,3,Hinjewadi Villa,3,No,12766500,8810.55900621118
+Chennai,Anna Nagar,4,2,977,1532,1,1987,1988,Villa,1,East,Yes,Semi-Furnished,9,5,Anna Nagar Villa,0,Yes,8171000,8363.357215967246
+Bengaluru,HSR Layout,3,1,3915,8440,1,2004,2006,Apartment,2,North,No,Semi-Furnished,5,0,HSR Layout Villa,0,Yes,35485000,9063.856960408684
+Delhi,Lajpat Nagar,3,4,1659,3990,1,1976,1978,Villa,2,South,No,Unfurnished,4,2,Lajpat Nagar Enclave,0,Yes,16930000,10204.942736588306
+Chennai,T Nagar,3,2,1387,5527,1,1991,2005,Independent House,3,South,No,Unfurnished,6,3,T Nagar Villa,0,Yes,11376000,8201.874549387167
+Chennai,Perambur,3,3,4024,8072,2,2024,0,Builder Floor,3,East,Yes,Unfurnished,6,1,Perambur Villa,1,No,32512000,8079.522862823062
+Bengaluru,Indiranagar,3,3,4783,9567,1,2022,2024,Villa,0,North,Yes,Unfurnished,7,0,Indiranagar Heights,1,No,43347000,9062.722140915743
+Chennai,T Nagar,4,2,1380,6375,1,1985,1989,Villa,2,North,No,Unfurnished,10,1,T Nagar Heights,3,No,11365000,8235.507246376812
+Delhi,Vasant Kunj,1,1,308,3854,2,1959,1974,Apartment,3,North,Yes,Unfurnished,5,0,Vasant Kunj Villa,1,No,3240000,10519.48051948052
+Mumbai,Bandra,4,1,1139,2879,2,1997,2024,Villa,1,West,Yes,Unfurnished,10,1,Bandra Heights,0,Yes,14013000,12302.89727831431
+Chennai,Adyar,2,2,3672,8768,3,2006,2011,Builder Floor,0,South,Yes,Unfurnished,6,2,Adyar Villa,2,Yes,29701000,8088.507625272331
+Delhi,Saket,1,2,4833,9806,3,1986,1986,Villa,1,South,No,Semi-Furnished,10,0,Saket Residency,3,No,48545000,10044.485826608732
+Mumbai,Bandra,4,1,4627,4775,2,1990,1997,Independent House,3,East,Yes,Semi-Furnished,1,0,Bandra Heights,0,No,55819000,12063.756213529285
+Delhi,Dwarka,1,4,4450,6846,3,2014,2025,Independent House,3,West,Yes,Unfurnished,8,4,Dwarka Residency,2,Yes,44835000,10075.280898876405
+Bengaluru,Whitefield,5,2,1572,6975,2,2025,0,Villa,3,South,Yes,Furnished,1,3,Whitefield Heights,3,Yes,14693000,9346.692111959288
+Bengaluru,Koramangala,1,1,1424,1659,1,2013,2017,Villa,1,East,Yes,Unfurnished,4,5,Koramangala Heights,0,No,12941000,9087.780898876405
+Chennai,Adyar,5,1,2454,8339,3,1959,2021,Independent House,2,North,No,Unfurnished,2,2,Adyar Residency,2,Yes,20052000,8171.149144254278
+Pune,Kothrud,2,1,660,911,1,1955,2014,Villa,3,South,Yes,Furnished,8,5,Kothrud Villa,1,No,5875000,8901.515151515152
+Delhi,Vasant Kunj,3,3,938,7096,1,2014,2023,Builder Floor,1,South,Yes,Semi-Furnished,1,3,Vasant Kunj Enclave,2,No,9695000,10335.820895522387
+Mumbai,Powai,4,1,3322,5015,2,2022,2023,Apartment,3,East,No,Furnished,8,1,Powai Residency,0,No,40209000,12103.853100541843
+Mumbai,Bandra,5,3,378,5916,1,1998,2024,Villa,0,South,Yes,Semi-Furnished,7,0,Bandra Residency,2,Yes,5001000,13230.15873015873
+Mumbai,Bandra,5,4,3351,7156,3,1960,1971,Apartment,3,North,Yes,Semi-Furnished,10,1,Bandra Residency,2,No,40697000,12144.732915547598
+Bengaluru,MG Road,3,3,4008,6285,1,1959,1983,Apartment,0,South,Yes,Furnished,7,3,MG Road Enclave,3,Yes,36527000,9113.522954091817
+Pune,Viman Nagar,2,4,2825,6670,2,1965,1969,Apartment,2,North,Yes,Semi-Furnished,2,0,Viman Nagar Residency,2,No,24327500,8611.504424778761
+Pune,Kothrud,3,3,1724,2283,2,2007,2023,Apartment,0,West,Yes,Furnished,1,0,Kothrud Heights,1,Yes,15099000,8758.120649651972
+Delhi,Vasant Kunj,3,1,2420,9985,1,1952,1959,Apartment,3,South,Yes,Semi-Furnished,1,0,Vasant Kunj Villa,0,Yes,24475000,10113.636363636364
+Pune,Baner,4,4,541,6861,3,2004,2008,Villa,1,South,No,Semi-Furnished,7,1,Baner Heights,1,No,4993500,9230.129390018485
+Chennai,Anna Nagar,5,4,799,2286,2,1999,2002,Independent House,1,South,Yes,Semi-Furnished,5,3,Anna Nagar Villa,2,No,6857000,8581.9774718398
+Chennai,Adyar,2,1,2912,7853,1,1953,1987,Builder Floor,3,East,Yes,Furnished,1,1,Adyar Residency,2,Yes,23626000,8113.324175824176
+Delhi,Lajpat Nagar,4,3,1723,4658,1,2025,2025,Villa,0,East,Yes,Unfurnished,3,3,Lajpat Nagar Enclave,1,No,17580000,10203.1340684852
+Mumbai,Andheri,1,2,2092,2305,3,2011,0,Villa,1,South,No,Unfurnished,2,2,Andheri Heights,0,Yes,25324000,12105.162523900573
+Pune,Hinjewadi,1,3,894,7064,3,2000,2017,Builder Floor,2,East,No,Furnished,2,5,Hinjewadi Villa,3,No,7919000,8857.941834451902
+Delhi,Lajpat Nagar,5,3,2128,7630,3,1972,1995,Villa,2,South,Yes,Unfurnished,0,5,Lajpat Nagar Villa,0,Yes,21755000,10223.214285714286
+Pune,Viman Nagar,5,2,4932,5834,2,1968,1988,Builder Floor,1,East,No,Furnished,10,0,Viman Nagar Enclave,3,Yes,42442000,8605.433901054339
+Bengaluru,Koramangala,2,1,3171,5323,1,1950,1955,Independent House,3,West,Yes,Semi-Furnished,7,3,Koramangala Enclave,3,Yes,28809000,9085.146641438032
+Chennai,Perambur,2,2,3996,4649,1,1987,1987,Villa,2,North,Yes,Semi-Furnished,2,3,Perambur Residency,0,Yes,32223000,8063.813813813814
+Bengaluru,HSR Layout,5,4,553,7669,3,1971,2008,Independent House,1,North,Yes,Semi-Furnished,3,1,HSR Layout Villa,2,No,5462000,9877.034358047016
+Bengaluru,Koramangala,1,1,3518,8251,3,2012,2013,Builder Floor,2,North,No,Furnished,4,5,Koramangala Villa,1,Yes,31942000,9079.590676520751
+Mumbai,Bandra,2,3,971,8779,1,1989,2013,Independent House,3,East,Yes,Unfurnished,8,3,Bandra Residency,2,No,11917000,12272.914521112256
+Bengaluru,Koramangala,4,1,2456,6108,2,1983,1996,Villa,0,South,Yes,Furnished,10,2,Koramangala Villa,1,Yes,22539000,9177.117263843647
+Chennai,Perambur,4,4,4991,6971,2,1988,1992,Independent House,0,South,Yes,Semi-Furnished,2,1,Perambur Residency,1,Yes,40378000,8090.162292125827
+Mumbai,Borivali,1,4,1954,8742,3,1968,2020,Villa,2,North,Yes,Semi-Furnished,8,3,Borivali Enclave,2,No,23733000,12145.854657113614
+Mumbai,Powai,5,4,1221,8061,1,1968,2003,Builder Floor,0,North,No,Unfurnished,5,3,Powai Enclave,3,No,15087000,12356.265356265356
+Pune,Aundh,4,1,1710,6272,2,1968,2006,Independent House,0,West,No,Unfurnished,3,0,Aundh Villa,2,No,14835000,8675.438596491229
+Mumbai,Juhu,3,3,2596,9550,2,1962,1990,Apartment,2,West,No,Semi-Furnished,6,4,Juhu Heights,1,No,31447000,12113.636363636364
+Delhi,Vasant Kunj,4,3,760,9252,1,1958,1996,Independent House,1,North,Yes,Furnished,3,0,Vasant Kunj Residency,0,No,8010000,10539.473684210527
+Mumbai,Juhu,2,3,3317,7169,3,2000,2019,Builder Floor,0,South,No,Semi-Furnished,9,3,Juhu Residency,3,No,40099000,12088.935785348207
+Bengaluru,Koramangala,3,1,2635,2909,2,1956,1975,Apartment,1,South,Yes,Semi-Furnished,10,3,Koramangala Heights,0,No,23960000,9092.979127134724
+Delhi,Rohini,5,1,2133,4250,3,1989,2005,Independent House,3,East,No,Semi-Furnished,3,3,Rohini Enclave,3,Yes,21765000,10203.93811533052
+Mumbai,Powai,3,3,2745,8401,1,2011,2012,Villa,2,East,No,Semi-Furnished,10,5,Powai Enclave,1,Yes,33265000,12118.3970856102
+Pune,Hinjewadi,1,4,2918,8544,1,1953,2015,Villa,2,West,No,Semi-Furnished,0,4,Hinjewadi Residency,2,Yes,25073000,8592.52912954078
+Pune,Baner,3,3,1692,4709,2,1962,2021,Apartment,2,South,No,Unfurnished,1,1,Baner Enclave,1,No,14677000,8674.34988179669
+Chennai,Adyar,3,3,2708,6557,1,2010,2010,Builder Floor,3,South,Yes,Unfurnished,6,4,Adyar Enclave,3,Yes,22044000,8140.3249630723785
+Delhi,Rohini,2,3,3652,8366,2,1968,1987,Apartment,0,West,No,Unfurnished,2,2,Rohini Heights,0,No,36750000,10062.979189485213
+Bengaluru,Koramangala,2,2,4310,5081,1,2005,2024,Independent House,3,West,No,Semi-Furnished,0,0,Koramangala Residency,2,Yes,39050000,9060.32482598608
+Bengaluru,HSR Layout,2,1,333,4459,1,1994,2012,Apartment,0,West,No,Furnished,1,0,HSR Layout Enclave,2,No,3252000,9765.765765765766
+Pune,Aundh,5,3,3852,9528,1,1993,2023,Villa,1,South,No,Furnished,3,1,Aundh Residency,1,Yes,33242000,8629.802699896158
+Pune,Aundh,2,1,3303,9178,3,1954,2001,Villa,0,North,Yes,Unfurnished,0,0,Aundh Heights,3,No,28335500,8578.716318498335
+Chennai,T Nagar,5,3,4186,9985,1,1976,2019,Builder Floor,2,West,Yes,Unfurnished,8,2,T Nagar Residency,3,Yes,33968000,8114.667940754897
+Pune,Aundh,1,3,1233,3024,2,1975,2012,Apartment,2,South,No,Unfurnished,6,2,Aundh Residency,0,No,10660500,8645.985401459853
+Delhi,Vasant Kunj,3,2,322,580,3,1961,1974,Independent House,1,North,Yes,Unfurnished,1,2,Vasant Kunj Residency,3,No,3560000,11055.900621118013
+Bengaluru,MG Road,1,1,1731,2427,2,1996,2020,Villa,3,North,Yes,Furnished,0,1,MG Road Residency,2,No,15829000,9144.425187752744
+Chennai,Perambur,3,1,3352,6209,1,1964,1988,Independent House,3,East,No,Unfurnished,7,3,Perambur Residency,0,Yes,27066000,8074.582338902148
+Mumbai,Bandra,1,4,4254,8964,3,2006,2010,Independent House,2,North,Yes,Semi-Furnished,7,0,Bandra Villa,3,Yes,51398000,12082.275505406677
+Mumbai,Juhu,3,1,4599,9372,3,2022,2022,Villa,0,West,Yes,Semi-Furnished,5,5,Juhu Villa,1,Yes,55518000,12071.754729288976
+Mumbai,Bandra,5,4,4361,5765,1,2012,2016,Apartment,2,East,Yes,Unfurnished,3,4,Bandra Villa,3,Yes,52842000,12116.94565466636
+Mumbai,Borivali,4,4,1021,9237,2,1990,1996,Independent House,0,North,No,Semi-Furnished,0,4,Borivali Heights,0,No,12612000,12352.595494613124
+Pune,Aundh,2,4,3092,6118,1,1978,2006,Villa,3,East,No,Furnished,1,5,Aundh Residency,0,No,26597000,8601.875808538163
+Bengaluru,Indiranagar,5,3,1170,1970,1,2013,2014,Independent House,0,East,Yes,Furnished,1,3,Indiranagar Residency,3,Yes,11085000,9474.358974358975
+Bengaluru,Whitefield,4,1,1309,8740,2,2025,0,Independent House,0,North,No,Unfurnished,7,4,Whitefield Residency,1,Yes,12116000,9255.920550038198
+Mumbai,Borivali,5,3,4429,7630,2,1981,1997,Independent House,2,East,No,Furnished,2,3,Borivali Enclave,2,Yes,53683000,12120.794761797246
+Delhi,Rohini,5,3,3128,8686,1,1972,2003,Villa,0,East,No,Unfurnished,9,5,Rohini Villa,2,No,31670000,10124.680306905371
+Mumbai,Powai,1,1,3420,4660,1,1957,1981,Villa,1,East,No,Furnished,0,5,Powai Enclave,1,Yes,41280000,12070.17543859649
+Bengaluru,MG Road,1,2,4897,8132,1,2015,2025,Villa,0,West,No,Semi-Furnished,10,2,MG Road Heights,0,No,44203000,9026.546865427814
+Delhi,Lajpat Nagar,4,2,3312,9547,3,2019,2021,Apartment,2,West,Yes,Unfurnished,1,1,Lajpat Nagar Residency,0,No,33465000,10104.166666666666
+Mumbai,Borivali,3,3,1365,4051,3,1982,0,Villa,3,South,Yes,Furnished,5,4,Borivali Heights,2,No,16810000,12315.018315018315
+Pune,Aundh,3,1,2903,7257,1,1973,2005,Builder Floor,1,West,No,Furnished,5,1,Aundh Residency,2,No,24980500,8605.06372717878
+Bengaluru,Indiranagar,2,4,4898,5020,1,1994,2021,Apartment,1,North,No,Semi-Furnished,1,3,Indiranagar Enclave,2,Yes,44402000,9065.332788893425
+Pune,Viman Nagar,5,4,4287,4696,2,1974,1993,Builder Floor,0,South,Yes,Unfurnished,1,1,Viman Nagar Residency,3,Yes,36969500,8623.629577793328
+Delhi,Lajpat Nagar,4,1,1559,1998,2,1992,1993,Builder Floor,0,North,Yes,Semi-Furnished,8,0,Lajpat Nagar Residency,2,No,15915000,10208.466966003849
+Chennai,Anna Nagar,4,4,2891,3079,2,1965,1998,Builder Floor,0,North,Yes,Semi-Furnished,8,0,Anna Nagar Enclave,2,Yes,23593000,8160.843998616396
+Bengaluru,MG Road,4,4,552,8367,1,2018,2020,Apartment,3,East,Yes,Semi-Furnished,10,5,MG Road Enclave,0,Yes,5383000,9751.811594202898
+Mumbai,Andheri,1,4,4700,9235,1,1989,2001,Villa,1,West,Yes,Furnished,2,1,Andheri Enclave,1,Yes,56755000,12075.531914893618
+Delhi,Lajpat Nagar,1,4,4802,5451,2,1958,1989,Builder Floor,1,West,No,Semi-Furnished,2,5,Lajpat Nagar Residency,0,No,48230000,10043.731778425656
+Pune,Kothrud,2,3,4280,8021,2,1989,2025,Apartment,2,East,No,Furnished,0,2,Kothrud Residency,1,No,36700000,8574.766355140187
+Bengaluru,Indiranagar,2,3,4231,8072,2,1995,2013,Independent House,0,South,Yes,Semi-Furnished,2,4,Indiranagar Residency,2,Yes,38414000,9079.177499409123
+Mumbai,Andheri,5,1,3618,9969,3,1977,1978,Villa,3,South,No,Semi-Furnished,3,4,Andheri Enclave,1,No,43771000,12098.12050856827
+Pune,Aundh,1,4,3280,7443,1,1980,2018,Apartment,1,West,Yes,Furnished,9,4,Aundh Residency,3,No,28215000,8602.134146341463
+Mumbai,Bandra,4,2,814,5195,2,1979,1980,Apartment,2,West,No,Semi-Furnished,0,0,Bandra Enclave,0,No,10068000,12368.550368550368
+Bengaluru,HSR Layout,5,2,3385,8789,2,1996,2013,Builder Floor,2,West,Yes,Unfurnished,6,2,HSR Layout Enclave,3,No,30885000,9124.07680945347
+Pune,Kothrud,5,2,3903,5309,1,1959,2023,Villa,1,South,Yes,Furnished,5,4,Kothrud Heights,1,No,33620500,8614.014860363823
+Bengaluru,Whitefield,4,4,4224,6000,3,1970,2010,Independent House,0,South,Yes,Furnished,9,4,Whitefield Residency,1,Yes,38561000,9129.024621212122
+Pune,Hinjewadi,1,2,2415,3939,3,2001,2019,Builder Floor,2,North,Yes,Semi-Furnished,9,3,Hinjewadi Villa,1,Yes,20787500,8607.660455486543
+Chennai,Perambur,2,2,4484,6700,1,1993,2021,Builder Floor,1,West,No,Furnished,1,0,Perambur Residency,3,Yes,36222000,8078.0553077609275
+Pune,Kothrud,2,4,619,9375,3,1965,1969,Independent House,1,North,No,Unfurnished,6,2,Kothrud Heights,3,Yes,5636500,9105.815831987076
+Chennai,Anna Nagar,3,1,3785,4931,2,2011,2017,Builder Floor,2,West,No,Furnished,0,5,Anna Nagar Heights,0,Yes,30625000,8091.149273447821
+Chennai,Velachery,3,4,3267,4190,1,2004,2023,Villa,2,West,No,Unfurnished,4,5,Velachery Villa,1,No,26441000,8093.357820630548
+Pune,Aundh,4,2,3332,7962,3,2011,2018,Villa,2,West,Yes,Unfurnished,1,5,Aundh Residency,3,Yes,28762000,8632.05282112845
+Mumbai,Bandra,5,4,3072,9682,3,1956,1975,Independent House,0,North,Yes,Semi-Furnished,9,3,Bandra Heights,0,No,37319000,12148.111979166666
+Delhi,Saket,1,1,3448,6780,3,2016,2019,Builder Floor,1,West,No,Furnished,3,5,Saket Enclave,1,Yes,34760000,10081.206496519722
+Pune,Aundh,5,2,1688,2328,2,1980,2020,Builder Floor,1,North,No,Semi-Furnished,5,5,Aundh Villa,3,Yes,14793000,8763.625592417062
+Pune,Kothrud,1,1,4802,7182,3,2021,2024,Villa,2,East,Yes,Unfurnished,3,3,Kothrud Villa,0,No,40982000,8534.36068304873
+Delhi,Vasant Kunj,5,1,4876,5518,3,1987,2007,Builder Floor,2,East,No,Semi-Furnished,9,3,Vasant Kunj Residency,2,No,49130000,10075.881870385561
+Chennai,Perambur,1,4,1252,5526,1,1998,2017,Apartment,1,East,No,Semi-Furnished,8,4,Perambur Heights,2,Yes,10286000,8215.654952076677
+Bengaluru,Whitefield,4,3,922,3896,2,1990,2011,Apartment,2,South,Yes,Semi-Furnished,3,1,Whitefield Residency,2,Yes,8733000,9471.800433839479
+Delhi,Rohini,2,3,1577,3374,1,1960,2022,Builder Floor,0,West,No,Unfurnished,5,3,Rohini Enclave,3,Yes,16075000,10193.405199746354
+Pune,Viman Nagar,4,2,1350,2287,3,2004,2018,Builder Floor,2,West,Yes,Semi-Furnished,1,5,Viman Nagar Villa,2,Yes,11900000,8814.814814814816
+Mumbai,Bandra,4,1,2965,5977,3,1983,1993,Villa,1,East,No,Unfurnished,5,2,Bandra Residency,3,No,35915000,12112.984822934233
+Delhi,Vasant Kunj,3,3,3581,5921,2,1973,2008,Apartment,1,North,No,Furnished,8,3,Vasant Kunj Villa,1,Yes,36230000,10117.285674392628
+Delhi,Vasant Kunj,1,2,3753,7895,1,2016,2023,Villa,3,East,No,Unfurnished,9,0,Vasant Kunj Villa,0,Yes,37710000,10047.961630695443
+Mumbai,Bandra,3,4,1088,8508,3,1992,2007,Villa,2,East,No,Furnished,6,0,Bandra Enclave,1,Yes,13526000,12431.985294117647
+Bengaluru,Indiranagar,3,4,3961,4653,2,1986,2014,Apartment,1,East,No,Unfurnished,9,4,Indiranagar Villa,0,Yes,36009000,9090.88613986367
+Delhi,Saket,2,3,2895,8294,2,1984,2021,Independent House,2,West,No,Unfurnished,9,4,Saket Villa,3,Yes,29275000,10112.262521588946
+Delhi,Dwarka,2,2,2361,8504,3,1960,1985,Apartment,3,North,Yes,Furnished,7,4,Dwarka Heights,0,No,23930000,10135.535789919526
+Pune,Kothrud,1,3,1572,3003,3,1999,2007,Apartment,1,East,No,Unfurnished,2,1,Kothrud Residency,0,Yes,13612000,8659.033078880408
+Bengaluru,Indiranagar,4,4,4728,7009,3,2006,2009,Apartment,3,West,No,Semi-Furnished,7,4,Indiranagar Residency,0,No,42932000,9080.372250423012
+Bengaluru,Indiranagar,4,3,1575,6598,1,1950,2015,Apartment,2,East,No,Unfurnished,0,5,Indiranagar Villa,3,No,14530000,9225.396825396825
+Mumbai,Borivali,3,2,359,9390,2,1974,1999,Independent House,3,South,Yes,Unfurnished,10,3,Borivali Villa,1,No,4598000,12807.799442896936
+Mumbai,Borivali,2,3,2632,7994,3,2018,2021,Independent House,1,North,Yes,Furnished,4,0,Borivali Villa,3,No,31979000,12150.075987841945
+Pune,Baner,2,3,458,3000,1,2018,0,Apartment,0,East,No,Furnished,7,5,Baner Heights,1,Yes,4243000,9264.192139737992
+Delhi,Dwarka,4,2,3100,6592,2,2013,2017,Independent House,0,East,Yes,Furnished,0,2,Dwarka Villa,0,No,31400000,10129.032258064517
+Delhi,Rohini,3,4,403,2451,3,1981,2004,Independent House,1,North,Yes,Semi-Furnished,1,4,Rohini Residency,3,No,4430000,10992.555831265508
+Bengaluru,Indiranagar,2,1,4802,9119,1,1982,2011,Villa,1,East,Yes,Unfurnished,3,0,Indiranagar Residency,3,No,43438000,9045.814244064974
+Mumbai,Bandra,3,1,3542,5583,1,1955,2014,Apartment,2,North,Yes,Furnished,7,0,Bandra Enclave,0,Yes,42854000,12098.814229249012
+Bengaluru,Koramangala,5,1,1330,9372,1,1990,2024,Villa,3,South,Yes,Unfurnished,6,2,Koramangala Residency,2,Yes,12375000,9304.511278195489
+Chennai,Anna Nagar,5,3,4746,8810,1,2022,2022,Villa,2,West,No,Unfurnished,8,1,Anna Nagar Heights,1,No,38343000,8079.013906447535
+Bengaluru,Indiranagar,5,3,4019,4074,3,2014,2019,Apartment,0,East,Yes,Semi-Furnished,1,5,Indiranagar Villa,1,No,36611000,9109.479970141827
+Pune,Hinjewadi,5,3,2942,6349,3,1991,1997,Builder Floor,0,North,Yes,Furnished,0,1,Hinjewadi Heights,3,Yes,25602000,8702.24337185588
+Mumbai,Andheri,5,4,4313,8670,3,2025,2025,Builder Floor,2,South,Yes,Furnished,3,5,Andheri Villa,0,No,52286000,12122.884303269186
+Mumbai,Juhu,5,4,3323,9879,3,1957,1990,Builder Floor,0,East,Yes,Furnished,8,0,Juhu Heights,1,No,40421000,12164.008426120976
+Delhi,Rohini,5,2,4969,6484,3,2021,2023,Builder Floor,2,West,No,Furnished,2,1,Rohini Villa,2,Yes,50215000,10105.65506138056
+Pune,Aundh,4,3,2881,7437,2,1997,2009,Independent House,2,South,Yes,Semi-Furnished,8,5,Aundh Enclave,2,No,24873500,8633.634154807358
+Chennai,Anna Nagar,1,1,2630,7560,1,2016,2017,Villa,0,East,Yes,Furnished,5,0,Anna Nagar Enclave,1,Yes,21305000,8100.760456273764
+Mumbai,Borivali,3,2,1433,5824,2,2024,0,Apartment,2,East,Yes,Unfurnished,6,4,Borivali Residency,0,No,17471000,12191.905094207956
+Chennai,Velachery,4,1,2760,3116,3,2023,2025,Builder Floor,0,East,No,Semi-Furnished,6,0,Velachery Residency,0,No,22370000,8105.072463768116
+Mumbai,Juhu,5,1,2915,7388,3,1969,1988,Apartment,1,North,No,Semi-Furnished,9,4,Juhu Heights,1,No,35335000,12121.783876500858
+Bengaluru,MG Road,2,2,3053,3779,2,2023,0,Independent House,2,North,No,Unfurnished,6,5,MG Road Residency,1,No,27692000,9070.422535211268
+Pune,Hinjewadi,4,4,4980,6636,3,2017,2019,Apartment,0,East,No,Semi-Furnished,10,4,Hinjewadi Heights,0,No,42710000,8576.305220883534
+Chennai,Adyar,3,2,2927,5799,3,1953,1991,Apartment,2,West,Yes,Semi-Furnished,0,1,Adyar Residency,2,Yes,23791000,8128.117526477622
+Mumbai,Andheri,1,2,1509,6272,1,1993,1999,Villa,3,West,Yes,Semi-Furnished,3,5,Andheri Residency,1,No,18278000,12112.657388999338
+Pune,Baner,5,2,450,6670,3,2017,0,Villa,1,North,No,Furnished,9,2,Baner Heights,3,Yes,4365000,9700.0
+Mumbai,Borivali,3,3,1183,1545,2,1999,2005,Independent House,0,East,No,Unfurnished,8,0,Borivali Residency,1,No,14491000,12249.366018596787
+Pune,Kothrud,1,2,4636,7183,2,2012,2017,Apartment,0,East,No,Semi-Furnished,10,2,Kothrud Residency,2,Yes,39636000,8549.611734253667
+Bengaluru,MG Road,1,3,2147,3439,2,2000,2020,Apartment,0,West,Yes,Semi-Furnished,3,4,MG Road Residency,3,No,19573000,9116.441546343736
+Pune,Viman Nagar,4,2,1993,7388,1,2024,2025,Apartment,1,East,Yes,Semi-Furnished,2,5,Viman Nagar Residency,2,Yes,17325500,8693.176116407427
+Pune,Aundh,1,2,2901,9828,1,1953,1992,Independent House,3,East,No,Unfurnished,10,5,Aundh Enclave,1,Yes,24853500,8567.218200620475
+Mumbai,Bandra,2,1,2486,7497,3,1979,2016,Apartment,1,North,No,Furnished,7,1,Bandra Villa,2,Yes,30177000,12138.777152051489
+Chennai,Anna Nagar,4,2,1641,4857,1,1954,2005,Builder Floor,2,West,Yes,Unfurnished,10,1,Anna Nagar Residency,0,Yes,13483000,8216.331505179769
+Chennai,Perambur,4,3,4048,6119,2,2001,2024,Builder Floor,3,East,No,Unfurnished,9,4,Perambur Heights,0,No,32714000,8081.521739130435
+Chennai,T Nagar,2,4,621,9808,2,2016,2025,Builder Floor,1,East,No,Semi-Furnished,4,2,T Nagar Villa,1,No,5243000,8442.834138486312
+Bengaluru,HSR Layout,1,2,4097,9439,2,1961,2024,Builder Floor,1,South,No,Semi-Furnished,5,3,HSR Layout Heights,1,No,37038000,9040.273370759092
+Pune,Hinjewadi,4,1,2348,5052,3,1970,2014,Builder Floor,0,North,No,Unfurnished,5,0,Hinjewadi Villa,1,No,20263000,8629.897785349234
+Pune,Baner,1,2,3045,7727,3,1969,1978,Apartment,1,North,No,Semi-Furnished,4,5,Baner Villa,2,Yes,26132500,8582.101806239738
+Mumbai,Bandra,2,1,2373,2523,2,2013,2025,Independent House,0,West,Yes,Furnished,9,5,Bandra Villa,3,No,28791000,12132.743362831858
+Chennai,T Nagar,5,1,2304,9580,3,1985,2023,Apartment,0,South,Yes,Furnished,10,2,T Nagar Heights,1,Yes,18937000,8219.184027777777
+Pune,Aundh,3,3,1018,1871,1,2003,2007,Apartment,2,South,No,Unfurnished,9,2,Aundh Heights,0,No,8913000,8755.40275049116
+Bengaluru,Indiranagar,4,1,3800,8359,1,1987,2016,Apartment,0,East,No,Unfurnished,6,4,Indiranagar Residency,1,Yes,34515000,9082.894736842105
+Mumbai,Powai,5,1,4262,9953,3,1986,2012,Villa,2,East,Yes,Unfurnished,9,3,Powai Villa,3,Yes,51604000,12107.93054903801
+Pune,Hinjewadi,3,2,312,2298,1,2009,2011,Apartment,3,West,Yes,Semi-Furnished,5,4,Hinjewadi Residency,0,Yes,2957000,9477.564102564103
+Bengaluru,Indiranagar,1,3,2759,6959,3,1991,0,Builder Floor,2,East,No,Unfurnished,9,4,Indiranagar Heights,1,Yes,25096000,9096.049293222182
+Bengaluru,Indiranagar,4,4,591,2865,2,1969,2008,Independent House,2,West,No,Unfurnished,0,4,Indiranagar Enclave,2,Yes,5759000,9744.50084602369
+Delhi,Lajpat Nagar,3,3,842,3338,2,1953,1995,Independent House,1,West,Yes,Unfurnished,1,2,Lajpat Nagar Enclave,0,No,8725000,10362.232779097387
+Chennai,T Nagar,4,2,3344,7096,2,1977,2009,Villa,1,North,No,Furnished,3,0,T Nagar Villa,0,No,27127000,8112.141148325359
+Pune,Hinjewadi,2,3,4260,8599,2,1991,1999,Builder Floor,1,South,Yes,Semi-Furnished,6,5,Hinjewadi Heights,0,No,36465000,8559.859154929578
+Mumbai,Powai,1,3,4124,4551,1,2016,2025,Villa,0,East,Yes,Semi-Furnished,3,1,Powai Enclave,2,No,49703000,12052.133850630456
+Chennai,T Nagar,3,2,1590,6123,1,1951,2021,Builder Floor,1,East,No,Semi-Furnished,2,5,T Nagar Enclave,1,Yes,13015000,8185.534591194969
+Mumbai,Juhu,5,3,4728,8412,1,1966,1966,Independent House,0,North,No,Furnished,1,3,Juhu Villa,1,No,57186000,12095.177664974619
+Pune,Viman Nagar,3,3,1923,7813,3,2018,2018,Independent House,1,North,No,Furnished,7,2,Viman Nagar Villa,3,Yes,16815500,8744.409776391056
+Delhi,Rohini,5,3,3277,6538,1,1992,2011,Independent House,3,North,Yes,Semi-Furnished,1,2,Rohini Villa,3,Yes,33250000,10146.475434848948
+Bengaluru,Indiranagar,5,2,4461,5354,2,1963,2003,Builder Floor,2,West,No,Unfurnished,6,1,Indiranagar Residency,1,No,40514000,9081.820219681686
+Chennai,T Nagar,3,2,3831,7447,3,1993,2007,Apartment,0,West,Yes,Unfurnished,9,3,T Nagar Enclave,0,No,30943000,8077.003393369877
+Delhi,Saket,4,1,1190,7448,2,2013,2022,Builder Floor,0,South,Yes,Unfurnished,10,0,Saket Residency,1,No,12210000,10260.504201680673
+Pune,Viman Nagar,4,4,1902,3636,3,1990,2008,Villa,3,East,Yes,Unfurnished,0,4,Viman Nagar Villa,1,No,16587000,8720.820189274447
+Mumbai,Juhu,5,1,306,9531,2,1964,2018,Villa,0,South,No,Unfurnished,9,3,Juhu Enclave,3,No,4037000,13192.81045751634
+Chennai,Anna Nagar,5,2,1720,9550,1,1974,2008,Independent House,2,West,Yes,Semi-Furnished,10,1,Anna Nagar Residency,0,Yes,14165000,8235.46511627907
+Mumbai,Bandra,4,4,1412,2849,1,2003,2016,Independent House,1,West,No,Unfurnished,7,3,Bandra Enclave,1,Yes,17349000,12286.827195467422
+Chennai,Perambur,1,4,2239,8122,3,1984,2009,Villa,0,North,No,Unfurnished,5,0,Perambur Villa,0,Yes,18192000,8125.055828494864
+Pune,Viman Nagar,4,1,4587,9634,1,1981,2010,Builder Floor,2,North,No,Unfurnished,0,3,Viman Nagar Villa,3,No,39284500,8564.312186614345
+Chennai,Adyar,3,3,1672,2300,3,1988,2023,Villa,0,West,Yes,Unfurnished,0,5,Adyar Enclave,0,No,13701000,8194.377990430621
+Chennai,T Nagar,2,1,2576,4690,1,1985,2001,Villa,0,North,Yes,Unfurnished,2,5,T Nagar Villa,2,Yes,20863000,8098.990683229814
+Bengaluru,Koramangala,4,2,4620,4941,2,1960,1977,Apartment,3,West,No,Furnished,10,3,Koramangala Residency,1,No,41970000,9084.415584415585
+Mumbai,Juhu,1,1,1672,9324,2,2010,2018,Independent House,1,West,No,Semi-Furnished,4,1,Juhu Villa,0,No,20184000,12071.77033492823
+Chennai,Anna Nagar,3,1,1097,9851,3,1995,2021,Villa,2,East,No,Furnished,4,5,Anna Nagar Villa,3,Yes,9186000,8373.746581586143
+Pune,Hinjewadi,5,3,1773,4389,3,1951,1951,Builder Floor,0,West,Yes,Unfurnished,1,5,Hinjewadi Villa,2,Yes,15575500,8784.827975183305
+Bengaluru,Indiranagar,2,1,494,2050,1,1977,2014,Builder Floor,0,North,Yes,Semi-Furnished,10,5,Indiranagar Residency,0,Yes,4671000,9455.465587044535
+Bengaluru,Indiranagar,4,1,4014,6328,2,1991,2006,Apartment,0,East,Yes,Semi-Furnished,6,2,Indiranagar Heights,2,No,36451000,9080.966616841057
+Delhi,Vasant Kunj,1,4,1943,6992,2,1972,2012,Independent House,0,South,No,Furnished,9,5,Vasant Kunj Heights,3,No,19760000,10169.840452907874
+Mumbai,Andheri,1,1,4980,7082,2,1952,2014,Apartment,0,North,No,Semi-Furnished,2,5,Andheri Enclave,3,Yes,59975000,12043.172690763053
+Pune,Baner,4,4,3608,9619,1,2019,2021,Builder Floor,3,West,Yes,Unfurnished,8,2,Baner Enclave,2,No,31063000,8609.478935698447
+Mumbai,Andheri,3,3,959,8539,2,1975,1985,Builder Floor,3,South,No,Unfurnished,6,0,Andheri Enclave,3,Yes,11883000,12391.032325338894
+Chennai,Velachery,2,1,1881,2138,3,2025,0,Independent House,3,North,No,Semi-Furnished,8,3,Velachery Heights,0,No,15238000,8101.010101010101
+Mumbai,Juhu,1,4,1268,4786,3,2016,2022,Apartment,1,North,Yes,Unfurnished,2,3,Juhu Heights,3,Yes,15566000,12276.02523659306
+Delhi,Rohini,1,2,709,5794,1,2008,2012,Builder Floor,0,North,No,Unfurnished,9,1,Rohini Heights,1,No,7235000,10204.513399153737
+Bengaluru,MG Road,3,1,4771,5946,2,1977,2024,Builder Floor,1,East,Yes,Furnished,4,1,MG Road Villa,1,No,43274000,9070.21588765458
+Pune,Hinjewadi,4,2,633,2868,1,1998,2021,Apartment,0,West,Yes,Furnished,0,1,Hinjewadi Heights,2,No,5790500,9147.709320695103
+Chennai,Velachery,2,2,2519,6854,2,2002,2008,Apartment,0,South,No,Unfurnished,1,5,Velachery Enclave,2,No,20382000,8091.306073838825
+Mumbai,Powai,2,2,1262,9998,1,1996,2022,Apartment,3,South,No,Furnished,3,0,Powai Residency,3,No,15444000,12237.717908082408
+Delhi,Rohini,1,1,3283,5668,1,2005,2012,Villa,3,North,Yes,Unfurnished,0,4,Rohini Residency,1,Yes,33020000,10057.873895826988
+Chennai,Perambur,1,1,2227,8186,2,2025,2025,Independent House,1,East,Yes,Furnished,5,1,Perambur Heights,1,No,18051000,8105.523125280647
+Delhi,Vasant Kunj,2,1,4158,9001,2,1956,2010,Apartment,1,West,Yes,Semi-Furnished,5,1,Vasant Kunj Villa,1,No,41790000,10050.505050505051
+Bengaluru,Koramangala,3,2,562,9929,1,1985,1992,Builder Floor,3,West,No,Furnished,5,1,Koramangala Enclave,1,Yes,5428000,9658.362989323843
+Pune,Aundh,2,1,3672,7996,2,1977,2013,Independent House,3,East,Yes,Unfurnished,6,5,Aundh Residency,1,No,31422000,8557.18954248366
+Chennai,Perambur,2,2,4999,5090,2,1955,1959,Independent House,0,West,No,Semi-Furnished,1,3,Perambur Villa,1,Yes,40257000,8053.010602120424
+Pune,Kothrud,4,2,1387,7309,2,1980,2020,Builder Floor,0,West,No,Furnished,7,4,Kothrud Heights,3,No,12209500,8802.811824080749
+Delhi,Vasant Kunj,2,3,4103,9919,3,1950,1958,Independent House,2,North,No,Semi-Furnished,4,5,Vasant Kunj Residency,0,No,41280000,10060.931026078479
+Mumbai,Powai,3,1,1209,7533,2,2009,2009,Villa,2,South,Yes,Unfurnished,3,1,Powai Enclave,1,Yes,14818000,12256.410256410256
+Chennai,Perambur,2,2,2925,5864,2,2014,2023,Independent House,2,North,Yes,Semi-Furnished,5,3,Perambur Villa,0,No,23625000,8076.923076923077
+Pune,Aundh,3,4,3315,9917,3,1958,1981,Independent House,0,North,No,Furnished,4,0,Aundh Heights,1,No,28597500,8626.696832579186
+Mumbai,Bandra,4,2,1973,6288,3,1952,1988,Independent House,1,West,No,Semi-Furnished,7,5,Bandra Heights,2,Yes,24076000,12202.73694880892
+Mumbai,Andheri,2,3,3672,8462,2,1991,2021,Independent House,3,East,Yes,Semi-Furnished,2,2,Andheri Residency,3,No,44364000,12081.699346405228
+Bengaluru,Whitefield,2,3,2629,6413,1,1970,2014,Villa,1,South,Yes,Furnished,3,0,Whitefield Heights,2,Yes,24051000,9148.345378470902
+Chennai,Adyar,3,2,1980,6637,3,1954,1993,Villa,1,East,No,Unfurnished,2,4,Adyar Enclave,0,Yes,16160000,8161.616161616162
+Chennai,Anna Nagar,2,4,2923,4251,1,2019,2023,Villa,3,East,Yes,Unfurnished,7,2,Anna Nagar Heights,3,Yes,23744000,8123.161135819364
+Delhi,Lajpat Nagar,1,3,503,7133,3,1978,2005,Villa,0,East,Yes,Unfurnished,10,1,Lajpat Nagar Residency,2,Yes,5335000,10606.361829025846
+Mumbai,Andheri,5,4,1015,9450,2,1974,2004,Villa,0,East,No,Furnished,6,2,Andheri Villa,2,Yes,12745000,12556.650246305418
+Bengaluru,Indiranagar,3,3,3950,8595,1,1977,2022,Independent House,3,West,No,Furnished,6,5,Indiranagar Villa,1,Yes,35950000,9101.26582278481
+Delhi,Rohini,3,4,4603,7400,1,2025,2025,Builder Floor,0,West,No,Semi-Furnished,2,4,Rohini Villa,1,Yes,46385000,10077.123615033674
+Delhi,Vasant Kunj,3,4,645,5642,3,1988,2018,Independent House,1,North,Yes,Furnished,4,2,Vasant Kunj Villa,0,No,6880000,10666.666666666666
+Chennai,Velachery,4,2,533,2538,2,2013,2013,Villa,3,West,No,Unfurnished,10,3,Velachery Heights,2,Yes,4644000,8712.945590994372
+Bengaluru,Koramangala,5,1,1497,6784,2,1967,1988,Apartment,0,East,No,Semi-Furnished,10,2,Koramangala Heights,2,No,13823000,9233.80093520374
+Pune,Kothrud,5,2,1801,8115,1,1971,2004,Villa,2,East,No,Unfurnished,5,0,Kothrud Enclave,1,Yes,15703500,8719.322598556357
+Delhi,Lajpat Nagar,3,3,4272,7697,2,1970,1975,Apartment,1,South,Yes,Unfurnished,9,5,Lajpat Nagar Heights,3,No,43070000,10081.928838951311
+Mumbai,Andheri,2,1,4228,7130,2,1996,1999,Independent House,2,South,No,Furnished,1,1,Andheri Residency,1,Yes,51046000,12073.320719016083
+Bengaluru,Koramangala,2,2,943,7953,3,1964,1967,Builder Floor,3,West,Yes,Furnished,1,0,Koramangala Heights,3,Yes,8902000,9440.084835630965
+Bengaluru,Whitefield,1,3,384,2015,1,1976,2012,Apartment,1,East,Yes,Furnished,2,5,Whitefield Enclave,2,No,3746000,9755.208333333334
+Delhi,Lajpat Nagar,5,2,4436,9157,1,1962,1962,Apartment,1,East,Yes,Unfurnished,0,5,Lajpat Nagar Heights,1,No,44730000,10083.408476104598
+Bengaluru,HSR Layout,2,4,1179,4192,2,1998,2010,Apartment,1,West,Yes,Semi-Furnished,1,3,HSR Layout Heights,1,No,10911000,9254.45292620865
+Bengaluru,Indiranagar,5,1,973,6398,2,1964,1987,Villa,3,East,No,Furnished,8,3,Indiranagar Enclave,3,Yes,9247000,9503.597122302159
+Mumbai,Borivali,3,2,404,8509,3,1963,2012,Independent House,0,North,Yes,Semi-Furnished,6,5,Borivali Heights,1,Yes,5208000,12891.089108910892
+Bengaluru,Koramangala,3,2,3611,4666,1,2004,2018,Villa,2,West,No,Semi-Furnished,10,4,Koramangala Villa,3,No,32774000,9076.156189421214
+Delhi,Vasant Kunj,1,1,2353,6411,2,1979,2018,Apartment,0,North,Yes,Furnished,7,5,Vasant Kunj Heights,1,No,23765000,10099.87250318742
+Pune,Viman Nagar,2,3,1089,2392,3,2016,2022,Independent House,1,East,No,Semi-Furnished,8,2,Viman Nagar Enclave,0,Yes,9556500,8775.482093663912
+Chennai,T Nagar,4,4,2876,9912,2,2006,2019,Builder Floor,0,South,No,Unfurnished,2,3,T Nagar Villa,1,No,23383000,8130.389429763561
+Chennai,Anna Nagar,1,4,4836,9304,3,2010,2024,Apartment,0,West,No,Semi-Furnished,9,3,Anna Nagar Enclave,2,No,38948000,8053.763440860215
+Mumbai,Andheri,5,1,1350,7403,2,2024,0,Villa,3,North,No,Semi-Furnished,5,3,Andheri Enclave,0,Yes,16570000,12274.074074074075
+Delhi,Rohini,3,1,836,5881,1,1993,2002,Builder Floor,2,North,No,Unfurnished,6,4,Rohini Villa,2,Yes,8640000,10334.928229665073
+Chennai,Perambur,1,3,3394,8116,2,1991,1996,Independent House,0,South,No,Semi-Furnished,8,5,Perambur Enclave,1,No,27347000,8057.4543311726575
+Bengaluru,MG Road,2,4,917,9746,1,1986,2001,Builder Floor,2,West,Yes,Unfurnished,1,5,MG Road Heights,2,No,8548000,9321.701199563795
+Mumbai,Powai,5,4,3798,5566,2,1959,1996,Villa,3,East,Yes,Semi-Furnished,6,2,Powai Villa,1,Yes,46076000,12131.648235913639
+Pune,Hinjewadi,5,4,2044,7507,3,2009,2016,Independent House,0,South,No,Semi-Furnished,2,1,Hinjewadi Residency,2,No,17834000,8725.04892367906
+Chennai,Adyar,1,2,3678,5914,2,1970,1985,Apartment,3,South,Yes,Furnished,3,0,Adyar Residency,2,No,29704000,8076.128330614464
+Chennai,Perambur,4,4,603,3962,1,1984,1991,Builder Floor,2,East,Yes,Unfurnished,0,5,Perambur Villa,0,Yes,5239000,8688.225538971808
+Mumbai,Juhu,5,3,820,7538,2,1961,2010,Apartment,1,North,Yes,Unfurnished,10,4,Juhu Enclave,3,Yes,10340000,12609.756097560976
+Delhi,Lajpat Nagar,1,3,2997,9865,3,1999,2023,Apartment,3,South,Yes,Furnished,2,1,Lajpat Nagar Enclave,3,No,30315000,10115.115115115115
+Bengaluru,HSR Layout,1,4,4670,7789,3,1964,1983,Independent House,3,South,No,Furnished,5,3,HSR Layout Enclave,2,Yes,42415000,9082.441113490364
+Pune,Kothrud,1,2,2372,6949,2,1989,2011,Builder Floor,1,West,No,Furnished,6,2,Kothrud Enclave,0,Yes,20437000,8615.93591905565
+Bengaluru,Koramangala,2,4,2898,9601,3,2002,2002,Villa,0,West,No,Unfurnished,6,2,Koramangala Villa,0,Yes,26412000,9113.871635610765
+Bengaluru,HSR Layout,1,3,3747,8729,3,2020,2024,Villa,3,North,Yes,Unfurnished,10,1,HSR Layout Villa,1,Yes,34013000,9077.39524953296
+Chennai,Velachery,3,3,973,2838,1,1981,2013,Apartment,3,East,No,Semi-Furnished,2,2,Velachery Residency,2,No,8074000,8298.047276464542
+Delhi,Dwarka,4,3,1790,5063,2,2023,2023,Builder Floor,0,South,Yes,Semi-Furnished,3,2,Dwarka Residency,0,No,18255000,10198.324022346369
+Pune,Baner,5,3,1522,3031,2,1971,2006,Builder Floor,0,West,No,Unfurnished,7,0,Baner Residency,1,Yes,13382000,8792.378449408672
+Bengaluru,Indiranagar,4,4,1366,8482,1,1977,1994,Apartment,3,South,No,Furnished,0,2,Indiranagar Enclave,1,No,12724000,9314.787701317717
+Delhi,Saket,5,4,1002,1221,2,1967,2021,Villa,3,South,No,Unfurnished,6,5,Saket Enclave,0,Yes,10480000,10459.081836327345
+Pune,Kothrud,1,3,2223,6130,2,1955,0,Villa,3,East,No,Unfurnished,5,1,Kothrud Heights,1,No,19090500,8587.719298245614
+Delhi,Lajpat Nagar,4,3,4134,5264,1,1990,2022,Independent House,1,East,Yes,Semi-Furnished,0,1,Lajpat Nagar Villa,2,No,41705000,10088.29221093372
+Chennai,Adyar,3,3,4535,7149,2,1971,1990,Independent House,1,West,Yes,Furnished,2,0,Adyar Residency,1,Yes,36725000,8098.125689084895
+Chennai,Adyar,2,4,3875,4875,2,1955,2010,Villa,3,West,No,Furnished,2,0,Adyar Enclave,0,Yes,31385000,8099.354838709677
+Bengaluru,Koramangala,2,3,4914,9761,1,2024,0,Apartment,3,North,Yes,Semi-Furnished,10,0,Koramangala Enclave,0,No,44461000,9047.822547822549
+Mumbai,Borivali,3,1,2950,4259,1,1960,2017,Independent House,3,East,Yes,Semi-Furnished,0,5,Borivali Villa,2,Yes,35705000,12103.389830508475
+Delhi,Dwarka,3,3,754,1962,3,1998,1999,Independent House,2,South,Yes,Semi-Furnished,1,0,Dwarka Residency,1,No,7880000,10450.928381962865
+Chennai,Adyar,2,1,2745,6816,2,1989,1996,Villa,0,East,Yes,Semi-Furnished,7,3,Adyar Villa,2,No,22185000,8081.9672131147545
+Mumbai,Borivali,3,2,3856,9072,2,1961,1965,Villa,3,South,Yes,Semi-Furnished,8,5,Borivali Heights,2,No,46577000,12079.097510373444
+Chennai,T Nagar,4,3,1517,3660,3,1988,2002,Independent House,2,North,Yes,Furnished,8,0,T Nagar Villa,3,Yes,12681000,8359.261700725116
+Chennai,Perambur,3,3,2387,7233,1,2014,0,Builder Floor,3,South,Yes,Semi-Furnished,0,0,Perambur Villa,2,No,19411000,8131.964809384164
+Pune,Baner,4,3,3096,9781,1,1977,1987,Builder Floor,2,North,No,Unfurnished,0,0,Baner Villa,0,Yes,26676000,8616.279069767443
+Delhi,Vasant Kunj,4,4,4287,6817,3,1996,2017,Independent House,2,North,Yes,Furnished,0,1,Vasant Kunj Heights,0,Yes,43400000,10123.629577793328
+Mumbai,Bandra,4,2,2280,5899,3,2018,2020,Builder Floor,2,West,Yes,Semi-Furnished,6,0,Bandra Heights,1,Yes,27770000,12179.82456140351
+Chennai,Anna Nagar,4,1,3982,8826,1,1975,1992,Independent House,0,East,Yes,Furnished,10,5,Anna Nagar Villa,3,No,32251000,8099.19638372677
+Pune,Aundh,5,3,603,8640,2,2012,2019,Independent House,1,North,Yes,Semi-Furnished,9,2,Aundh Heights,2,No,5560500,9221.393034825871
+Chennai,T Nagar,4,3,3972,9736,2,1952,1971,Villa,1,West,No,Semi-Furnished,3,4,T Nagar Residency,2,No,32136000,8090.634441087614
+Delhi,Saket,4,4,3251,9821,2,1970,2008,Apartment,2,North,No,Furnished,2,1,Saket Residency,3,Yes,33040000,10163.026760996616
+Chennai,Anna Nagar,3,2,2015,6626,1,1952,1996,Villa,2,South,Yes,Unfurnished,0,0,Anna Nagar Enclave,3,Yes,16470000,8173.697270471464
+Pune,Hinjewadi,1,2,4284,6446,2,1995,1996,Villa,1,North,Yes,Semi-Furnished,7,0,Hinjewadi Heights,0,Yes,36639000,8552.52100840336
+Pune,Kothrud,2,1,1982,9494,2,1970,2015,Villa,3,West,Yes,Furnished,10,2,Kothrud Enclave,1,Yes,17182000,8669.021190716448
+Delhi,Vasant Kunj,4,1,2309,9197,2,1993,2010,Apartment,0,East,No,Unfurnished,6,2,Vasant Kunj Residency,1,No,23375000,10123.43005630143
+Delhi,Rohini,4,4,3653,7461,3,1996,2025,Builder Floor,3,South,Yes,Unfurnished,8,0,Rohini Heights,2,No,36965000,10119.080208048179
+Chennai,Velachery,4,1,3521,9790,1,1969,2025,Builder Floor,2,West,No,Unfurnished,8,2,Velachery Enclave,2,Yes,28498000,8093.723374041466
+Bengaluru,HSR Layout,5,2,3609,7314,3,1976,2009,Independent House,2,West,Yes,Semi-Furnished,1,0,HSR Layout Enclave,3,Yes,32971000,9135.771681906344
+Pune,Aundh,3,2,1060,9493,3,1989,2021,Villa,1,North,Yes,Unfurnished,9,2,Aundh Residency,2,No,9335000,8806.603773584906
+Pune,Kothrud,1,3,2427,7613,3,1995,2001,Builder Floor,0,West,No,Unfurnished,0,3,Kothrud Enclave,1,Yes,20894500,8609.188298310672
+Bengaluru,Indiranagar,3,2,3393,7700,3,1981,1986,Villa,1,East,No,Furnished,2,5,Indiranagar Villa,3,Yes,30977000,9129.678750368406
+Mumbai,Andheri,4,2,4201,6010,2,1959,2005,Independent House,3,East,No,Unfurnished,6,3,Andheri Villa,3,Yes,50807000,12094.025232087599
+Delhi,Lajpat Nagar,2,4,4049,5158,3,2015,2022,Builder Floor,1,West,No,Furnished,2,4,Lajpat Nagar Enclave,0,No,40845000,10087.675969375154
+Mumbai,Andheri,3,3,629,9244,1,1965,1987,Villa,2,East,No,Semi-Furnished,0,1,Andheri Residency,3,Yes,7903000,12564.387917329093
+Bengaluru,Indiranagar,2,2,4304,4371,1,2020,2021,Builder Floor,0,West,No,Unfurnished,4,4,Indiranagar Villa,2,No,38946000,9048.791821561339
+Chennai,Perambur,2,2,4435,9698,2,2007,2020,Apartment,2,North,No,Semi-Furnished,3,3,Perambur Enclave,0,No,35680000,8045.095828635851
+Bengaluru,Whitefield,2,1,4985,7565,3,1965,2005,Builder Floor,1,North,Yes,Semi-Furnished,8,0,Whitefield Heights,1,Yes,45145000,9056.168505516549
+Bengaluru,Koramangala,2,4,993,9784,3,1991,2015,Builder Floor,3,North,No,Semi-Furnished,2,3,Koramangala Heights,2,No,9247000,9312.185297079557
+Bengaluru,Whitefield,1,1,4738,6165,2,1968,1978,Villa,0,South,No,Semi-Furnished,10,1,Whitefield Heights,2,Yes,42842000,9042.21190375686
+Mumbai,Andheri,3,4,1108,6401,1,2002,2011,Villa,3,North,Yes,Furnished,3,4,Andheri Residency,3,No,13731000,12392.59927797834
+Mumbai,Juhu,1,3,4107,8688,2,1958,2018,Builder Floor,3,South,Yes,Semi-Furnished,8,4,Juhu Heights,1,Yes,49554000,12065.741417092768
+Bengaluru,HSR Layout,4,4,987,9236,1,1968,1990,Apartment,1,West,No,Furnished,0,3,HSR Layout Enclave,1,Yes,9363000,9486.322188449849
+Mumbai,Borivali,3,3,3414,6342,3,1977,2013,Villa,0,South,Yes,Semi-Furnished,1,3,Borivali Heights,1,No,41308000,12099.589923843
+Chennai,Velachery,5,3,3106,8359,2,2007,2014,Apartment,2,East,Yes,Semi-Furnished,9,2,Velachery Heights,1,Yes,25318000,8151.3200257566
+Pune,Baner,1,1,1721,8540,3,2012,2023,Independent House,0,North,Yes,Unfurnished,7,5,Baner Heights,2,No,14823500,8613.306217315514
+Pune,Viman Nagar,4,2,369,2463,2,1997,2025,Apartment,3,North,Yes,Unfurnished,0,2,Viman Nagar Enclave,1,Yes,3526500,9556.91056910569
+Pune,Viman Nagar,2,2,4345,7368,1,1985,2015,Apartment,0,South,No,Furnished,4,4,Viman Nagar Villa,1,Yes,37252500,8573.647871116225
+Pune,Aundh,5,2,835,2986,3,1958,1973,Villa,1,East,Yes,Unfurnished,0,5,Aundh Enclave,3,Yes,7587500,9086.826347305388
+Chennai,T Nagar,3,4,3633,5927,1,2016,2022,Independent House,2,North,Yes,Furnished,4,3,T Nagar Villa,2,Yes,29534000,8129.369666941921
+Chennai,Velachery,3,1,4984,5241,3,1978,2021,Independent House,0,South,Yes,Furnished,5,2,Velachery Heights,0,Yes,40262000,8078.250401284109
+Chennai,Anna Nagar,1,3,2351,4425,1,2010,2016,Villa,0,East,Yes,Furnished,9,4,Anna Nagar Villa,0,No,19068000,8110.591237771161
+Pune,Kothrud,1,1,573,6806,2,1958,1973,Builder Floor,3,North,No,Unfurnished,10,3,Kothrud Heights,0,Yes,5040500,8796.684118673647
+Pune,Kothrud,3,4,3590,4425,3,2002,2008,Builder Floor,3,West,No,Semi-Furnished,9,4,Kothrud Heights,2,Yes,30925000,8614.206128133705
+Chennai,Perambur,3,2,1184,2916,1,1958,1981,Apartment,2,East,No,Semi-Furnished,9,3,Perambur Residency,1,Yes,9767000,8249.155405405405
+Mumbai,Andheri,2,3,3870,8123,3,1995,2013,Apartment,1,West,No,Unfurnished,5,2,Andheri Enclave,0,Yes,46740000,12077.519379844962
+Mumbai,Bandra,5,1,3757,6623,1,1975,2014,Apartment,0,East,Yes,Unfurnished,7,5,Bandra Villa,2,No,45439000,12094.490284801703
+Pune,Viman Nagar,4,3,1629,3396,2,1955,2017,Apartment,0,South,Yes,Semi-Furnished,9,1,Viman Nagar Residency,3,No,14246500,8745.549416820135
+Chennai,Velachery,4,2,355,6349,1,1959,2003,Builder Floor,0,South,No,Semi-Furnished,3,5,Velachery Enclave,0,Yes,3170000,8929.577464788732
+Delhi,Rohini,3,2,2093,9396,2,1972,1992,Apartment,1,South,Yes,Furnished,4,0,Rohini Heights,1,No,21295000,10174.390826564739
+Mumbai,Juhu,2,3,4037,6054,2,1997,2017,Apartment,3,North,Yes,Furnished,2,1,Juhu Residency,3,No,48819000,12092.890760465692
+Bengaluru,HSR Layout,4,2,678,3826,3,1987,1995,Villa,1,North,No,Furnished,8,4,HSR Layout Villa,1,Yes,6562000,9678.466076696166
+Chennai,Perambur,1,2,4466,7695,3,2015,2019,Independent House,3,South,No,Unfurnished,5,4,Perambur Villa,3,No,35943000,8048.141513658755
+Bengaluru,HSR Layout,4,1,1997,3845,1,2007,2013,Independent House,1,East,No,Semi-Furnished,9,1,HSR Layout Enclave,2,Yes,18303000,9165.24787180771
+Delhi,Dwarka,3,4,4550,7480,1,2024,0,Independent House,2,West,No,Semi-Furnished,6,3,Dwarka Enclave,3,No,45835000,10073.626373626374
+Bengaluru,MG Road,1,2,3918,5883,2,1959,2003,Builder Floor,2,North,No,Furnished,1,0,MG Road Heights,2,Yes,35567000,9077.84583971414
+Pune,Hinjewadi,3,2,2997,5095,2,1985,1996,Apartment,2,North,No,Semi-Furnished,5,3,Hinjewadi Villa,0,No,25724500,8583.416750083417
+Pune,Hinjewadi,4,2,2158,8133,3,1976,2005,Apartment,3,West,No,Furnished,5,1,Hinjewadi Villa,3,Yes,18833000,8727.062094531973
+Chennai,Anna Nagar,5,1,3369,4557,3,1966,1984,Builder Floor,3,East,No,Furnished,6,3,Anna Nagar Villa,2,No,27397000,8132.086672603146
+Pune,Kothrud,5,1,1439,4007,2,2022,2025,Independent House,3,South,No,Furnished,8,3,Kothrud Residency,3,Yes,12721500,8840.51424600417
+Bengaluru,HSR Layout,4,3,1063,3921,1,2020,2020,Builder Floor,3,North,Yes,Furnished,1,3,HSR Layout Enclave,1,Yes,10042000,9446.848541862653
+Bengaluru,HSR Layout,1,4,770,6859,3,1951,1971,Villa,3,West,Yes,Furnished,2,4,HSR Layout Villa,3,Yes,7355000,9551.948051948051
+Chennai,Velachery,2,2,2837,6427,3,2010,2014,Villa,1,West,No,Furnished,0,1,Velachery Villa,0,No,22991000,8103.983080719069
+Pune,Hinjewadi,5,3,4963,9034,2,2009,2009,Builder Floor,2,West,No,Unfurnished,4,3,Hinjewadi Residency,3,Yes,42660500,8595.708240983276
+Delhi,Lajpat Nagar,4,4,3451,8900,1,2022,0,Independent House,0,South,Yes,Semi-Furnished,10,4,Lajpat Nagar Enclave,0,Yes,34925000,10120.254998551145
+Chennai,Anna Nagar,5,1,3320,3996,1,2014,2025,Villa,3,West,Yes,Semi-Furnished,3,4,Anna Nagar Heights,3,Yes,26980000,8126.506024096386
+Mumbai,Borivali,4,3,3571,5213,2,1954,1954,Villa,0,South,No,Unfurnished,7,3,Borivali Villa,0,Yes,43232000,12106.412769532344
+Pune,Hinjewadi,4,2,4156,6492,1,1971,2023,Builder Floor,0,South,No,Furnished,8,5,Hinjewadi Villa,1,Yes,35746000,8601.058710298365
+Mumbai,Juhu,2,4,3233,4740,1,1954,2021,Apartment,3,North,Yes,Semi-Furnished,4,3,Juhu Heights,0,Yes,39111000,12097.432725023198
+Chennai,Velachery,2,3,2254,3942,1,1952,2004,Builder Floor,0,East,Yes,Unfurnished,10,0,Velachery Residency,0,Yes,18317000,8126.441881100266
+Delhi,Dwarka,4,1,2979,5672,3,1974,2012,Apartment,3,West,Yes,Furnished,3,0,Dwarka Enclave,2,Yes,30260000,10157.771064115475
+Mumbai,Borivali,3,1,3488,5280,2,1978,1981,Villa,2,North,Yes,Furnished,6,2,Borivali Villa,0,Yes,42226000,12106.077981651377
+Bengaluru,Whitefield,5,3,3483,9086,3,1967,1987,Apartment,2,West,Yes,Semi-Furnished,0,4,Whitefield Villa,3,Yes,31867000,9149.29658340511
+Pune,Aundh,1,2,473,2555,2,1980,2006,Apartment,0,North,Yes,Semi-Furnished,7,2,Aundh Residency,1,No,4210500,8901.69133192389
+Delhi,Dwarka,2,4,2992,4141,2,1990,1991,Independent House,2,North,Yes,Unfurnished,5,2,Dwarka Residency,1,Yes,30270000,10116.978609625668
+Delhi,Rohini,5,4,4571,7255,1,2006,2025,Builder Floor,0,West,Yes,Furnished,0,5,Rohini Residency,1,Yes,46265000,10121.417632903085
+Mumbai,Bandra,5,2,2235,6441,1,2004,2017,Villa,1,South,Yes,Semi-Furnished,2,4,Bandra Residency,2,No,27205000,12172.259507829978
+Pune,Baner,2,3,4241,4946,2,2000,2011,Apartment,3,West,No,Unfurnished,9,5,Baner Villa,1,No,36293500,8557.769394010846
+Mumbai,Borivali,4,1,2759,7684,3,1969,2003,Apartment,2,West,No,Semi-Furnished,7,2,Borivali Villa,3,Yes,33493000,12139.54331279449
+Bengaluru,Koramangala,4,2,1567,4723,1,1951,2014,Villa,3,West,No,Semi-Furnished,5,3,Koramangala Villa,2,Yes,14463000,9229.7383535418
+Chennai,T Nagar,1,4,4933,6313,1,2005,2012,Villa,3,East,Yes,Unfurnished,6,3,T Nagar Residency,1,No,39694000,8046.62477194405
+Mumbai,Juhu,1,2,2440,7449,2,1968,1983,Apartment,1,North,Yes,Furnished,10,5,Juhu Villa,3,Yes,29625000,12141.393442622952
+Pune,Hinjewadi,4,2,3796,5917,3,1988,2019,Independent House,2,West,Yes,Furnished,10,4,Hinjewadi Enclave,1,No,32701000,8614.59430979979
+Delhi,Vasant Kunj,3,1,1679,9785,1,1962,1969,Independent House,3,East,No,Furnished,2,2,Vasant Kunj Residency,1,Yes,17130000,10202.501488981537
+Chennai,Velachery,5,1,3991,8686,1,1973,1984,Builder Floor,1,South,No,Semi-Furnished,7,5,Velachery Heights,1,Yes,32293000,8091.455775494864
+Bengaluru,Whitefield,4,1,2567,3143,2,1953,1982,Independent House,3,North,Yes,Furnished,4,0,Whitefield Heights,0,Yes,23523000,9163.61511492014
+Pune,Kothrud,4,3,4280,8206,2,2004,2013,Villa,2,East,Yes,Semi-Furnished,10,3,Kothrud Villa,0,No,36735000,8582.943925233645
+Bengaluru,Whitefield,1,4,3591,9582,1,1953,1967,Villa,1,East,No,Unfurnished,10,5,Whitefield Villa,3,Yes,32604000,9079.36507936508
+Mumbai,Juhu,1,3,674,6057,3,2006,2012,Independent House,3,North,No,Semi-Furnished,7,5,Juhu Heights,3,No,8333000,12363.501483679525
+Pune,Hinjewadi,2,1,1347,9555,1,1988,2022,Independent House,1,West,Yes,Semi-Furnished,10,4,Hinjewadi Residency,1,Yes,11689500,8678.173719376391
+Delhi,Dwarka,1,4,539,3214,2,1999,2022,Villa,1,East,No,Unfurnished,1,5,Dwarka Residency,3,Yes,5695000,10565.862708719851
+Bengaluru,Koramangala,5,1,3111,6249,3,1998,2017,Independent House,1,South,No,Furnished,4,0,Koramangala Heights,0,No,28414000,9133.39762134362
+Pune,Hinjewadi,1,3,1343,6527,2,2023,0,Villa,0,South,No,Semi-Furnished,5,2,Hinjewadi Residency,1,Yes,11660500,8682.427401340283
+Chennai,T Nagar,5,4,2888,4123,2,1978,2008,Independent House,1,East,Yes,Unfurnished,10,5,T Nagar Heights,2,No,23569000,8161.01108033241
+Pune,Kothrud,3,4,2067,6172,2,1998,1998,Villa,1,South,Yes,Unfurnished,0,1,Kothrud Villa,3,No,17949500,8683.841315916789
+Delhi,Dwarka,5,4,3064,6574,3,2010,2020,Independent House,3,North,No,Semi-Furnished,3,5,Dwarka Villa,0,Yes,31120000,10156.657963446476
+Bengaluru,HSR Layout,1,3,4048,9460,1,2023,2023,Independent House,3,East,Yes,Furnished,3,5,HSR Layout Residency,0,No,36692000,9064.229249011858
+Pune,Kothrud,2,4,3798,9414,1,1957,1968,Villa,3,South,Yes,Furnished,8,5,Kothrud Enclave,3,Yes,32718000,8614.533965244866
+Chennai,Velachery,1,1,2273,5572,2,1988,2025,Apartment,3,North,No,Unfurnished,6,2,Velachery Villa,2,Yes,18384000,8087.989441267048
+Mumbai,Andheri,1,1,4307,9611,3,2015,2017,Builder Floor,3,East,Yes,Unfurnished,2,3,Andheri Villa,3,No,51894000,12048.757836080798
+Pune,Hinjewadi,1,3,820,9676,1,2001,2022,Builder Floor,3,West,Yes,Unfurnished,9,4,Hinjewadi Heights,1,Yes,7220000,8804.878048780487
+Delhi,Lajpat Nagar,2,1,4844,8557,2,1965,1966,Apartment,1,South,Yes,Unfurnished,4,0,Lajpat Nagar Heights,0,No,48635000,10040.255986787779
+Bengaluru,HSR Layout,2,4,300,4418,2,1955,2020,Villa,3,South,No,Unfurnished,5,4,HSR Layout Enclave,1,Yes,3025000,10083.333333333334
+Mumbai,Bandra,1,2,1460,6420,1,1967,2004,Apartment,2,East,Yes,Unfurnished,9,3,Bandra Heights,2,No,17705000,12126.712328767124
+Chennai,Velachery,4,4,982,5196,3,2004,2025,Apartment,1,North,No,Unfurnished,10,1,Velachery Enclave,1,No,8251000,8402.240325865581
+Delhi,Saket,4,4,512,4617,1,1984,1990,Builder Floor,3,North,No,Unfurnished,1,2,Saket Enclave,2,Yes,5540000,10820.3125
+Delhi,Saket,1,1,3389,5259,2,1963,1977,Apartment,2,West,Yes,Unfurnished,5,5,Saket Enclave,2,Yes,34115000,10066.391265860137
+Mumbai,Bandra,3,4,1780,4657,3,2018,2025,Independent House,3,South,No,Furnished,10,4,Bandra Residency,1,Yes,21830000,12264.044943820225
+Chennai,Perambur,3,1,3332,9177,1,2003,2024,Independent House,1,West,No,Semi-Furnished,8,2,Perambur Enclave,3,Yes,26951000,8088.535414165666
+Bengaluru,Whitefield,3,4,2861,9835,1,1960,1968,Apartment,0,South,Yes,Furnished,4,4,Whitefield Villa,0,No,26139000,9136.315973435861
+Pune,Hinjewadi,4,4,4518,8929,3,1965,1989,Builder Floor,1,North,No,Unfurnished,8,5,Hinjewadi Enclave,1,Yes,38848000,8598.494909251882
+Pune,Baner,2,2,1732,3012,2,1967,1998,Villa,0,West,No,Semi-Furnished,2,2,Baner Heights,2,Yes,15002000,8661.662817551964
+Pune,Kothrud,3,3,4257,6711,2,1977,0,Independent House,1,East,Yes,Semi-Furnished,9,3,Kothrud Heights,2,Yes,36569500,8590.439276485788
+Pune,Baner,3,3,3199,4126,1,1994,2004,Independent House,2,North,Yes,Semi-Furnished,7,1,Baner Heights,1,No,27491500,8593.779306033135
+Mumbai,Borivali,1,2,2349,4251,2,2000,2010,Villa,2,West,Yes,Unfurnished,4,0,Borivali Villa,3,Yes,28458000,12114.942528735632
+Delhi,Saket,4,1,3242,9101,1,1964,1975,Villa,0,South,No,Semi-Furnished,5,0,Saket Residency,1,No,32685000,10081.739666872301
+Bengaluru,Whitefield,4,4,4806,8915,3,1966,1985,Independent House,3,South,Yes,Furnished,0,1,Whitefield Residency,2,Yes,43814000,9116.52101539742
+Delhi,Dwarka,3,4,365,7531,2,1987,2004,Independent House,0,West,Yes,Unfurnished,2,5,Dwarka Residency,1,No,4000000,10958.90410958904
+Mumbai,Juhu,2,4,1925,5857,3,1963,1985,Apartment,1,South,Yes,Furnished,6,0,Juhu Enclave,1,Yes,23545000,12231.16883116883
+Chennai,T Nagar,5,2,1044,1928,2,2002,2017,Villa,1,South,No,Semi-Furnished,7,0,T Nagar Villa,0,No,8702000,8335.249042145593
+Mumbai,Juhu,3,3,3175,9054,2,1981,2000,Builder Floor,1,North,Yes,Furnished,10,5,Juhu Enclave,1,No,38495000,12124.409448818898
+Chennai,Adyar,5,1,3829,5393,2,2012,2016,Villa,2,North,Yes,Unfurnished,0,5,Adyar Residency,2,No,31007000,8097.936798119614
+Bengaluru,HSR Layout,5,3,2251,7627,2,1976,2012,Independent House,0,North,Yes,Unfurnished,9,0,HSR Layout Heights,1,Yes,20729000,9208.796090626389
+Chennai,T Nagar,1,3,2769,8761,2,1975,2008,Apartment,0,South,Yes,Semi-Furnished,8,5,T Nagar Enclave,2,No,22387000,8084.868183459733
+Chennai,T Nagar,4,1,4255,7737,3,2014,2025,Builder Floor,1,East,Yes,Semi-Furnished,0,4,T Nagar Heights,1,No,34370000,8077.555816686251
+Chennai,Perambur,5,1,1655,8877,3,1999,2015,Independent House,3,East,Yes,Furnished,0,1,Perambur Residency,0,No,13680000,8265.861027190333
+Pune,Aundh,3,3,2104,4581,3,1984,2018,Builder Floor,1,South,Yes,Unfurnished,3,2,Aundh Heights,1,No,18224000,8661.596958174905
+Delhi,Saket,1,2,2020,6449,1,1950,1993,Villa,2,North,No,Unfurnished,2,3,Saket Enclave,2,Yes,20410000,10103.960396039603
+Mumbai,Juhu,2,3,1747,5991,1,2018,2018,Independent House,2,South,No,Furnished,5,2,Juhu Residency,3,Yes,21344000,12217.51574127075
+Chennai,Velachery,4,3,1515,9413,1,2013,2014,Independent House,1,South,Yes,Unfurnished,7,5,Velachery Residency,2,Yes,12535000,8273.927392739273
+Bengaluru,Koramangala,2,4,1838,2456,1,1959,2012,Apartment,3,West,Yes,Unfurnished,8,1,Koramangala Heights,0,No,16807000,9144.17845484222
+Chennai,T Nagar,1,1,658,2873,1,1960,1993,Apartment,0,North,Yes,Unfurnished,5,5,T Nagar Heights,1,Yes,5454000,8288.753799392098
+Chennai,Perambur,4,2,2818,5585,2,1969,1983,Builder Floor,2,North,Yes,Furnished,1,4,Perambur Enclave,0,No,22944000,8141.94464158978
+Delhi,Dwarka,2,1,2156,5705,2,1968,1989,Villa,1,West,Yes,Semi-Furnished,2,0,Dwarka Residency,0,No,21755000,10090.445269016698
+Bengaluru,Whitefield,5,3,1269,7225,1,1955,1973,Apartment,3,East,Yes,Unfurnished,6,1,Whitefield Enclave,2,No,11836000,9327.02915681639
+Mumbai,Juhu,4,3,2474,9165,3,1959,0,Apartment,1,East,Yes,Semi-Furnished,7,5,Juhu Villa,0,Yes,30113000,12171.78658043654
+Pune,Baner,3,2,1040,6382,1,1973,2021,Independent House,2,East,No,Semi-Furnished,7,5,Baner Villa,2,Yes,9150000,8798.076923076924
+Delhi,Vasant Kunj,4,4,4713,9135,2,2018,2025,Apartment,3,North,No,Unfurnished,9,5,Vasant Kunj Residency,0,Yes,47540000,10086.993422448546
+Bengaluru,Whitefield,2,1,3268,7892,2,1967,2024,Builder Floor,0,East,No,Furnished,4,3,Whitefield Residency,3,Yes,29752000,9104.039167686658
+Delhi,Rohini,1,2,1260,3654,2,1953,2006,Villa,0,North,Yes,Semi-Furnished,9,1,Rohini Heights,1,No,12790000,10150.79365079365
+Delhi,Dwarka,2,1,402,9777,2,1969,2016,Apartment,3,South,No,Semi-Furnished,6,5,Dwarka Enclave,3,Yes,4285000,10659.203980099503
+Bengaluru,Whitefield,2,1,563,3456,3,1970,0,Independent House,3,West,No,Unfurnished,8,2,Whitefield Residency,3,Yes,5352000,9506.216696269983
+Bengaluru,Whitefield,5,4,1325,4846,2,1957,1984,Independent House,1,North,No,Semi-Furnished,5,5,Whitefield Villa,3,Yes,12430000,9381.132075471698
+Mumbai,Juhu,4,2,2511,3449,1,1959,2004,Villa,0,South,No,Furnished,8,0,Juhu Heights,1,Yes,30552000,12167.26403823178
+Bengaluru,Koramangala,5,2,565,4552,2,1960,1964,Independent House,0,North,No,Furnished,4,0,Koramangala Enclave,2,No,5540000,9805.309734513274
+Pune,Hinjewadi,3,4,3215,4326,3,1962,2003,Independent House,0,South,Yes,Unfurnished,6,3,Hinjewadi Heights,2,Yes,27762500,8635.303265940902
+Delhi,Vasant Kunj,1,1,2197,9492,1,1968,2016,Apartment,2,West,Yes,Semi-Furnished,4,2,Vasant Kunj Villa,0,No,22095000,10056.895766954938
+Delhi,Rohini,5,1,1548,9749,1,1951,1968,Villa,0,West,Yes,Semi-Furnished,5,1,Rohini Enclave,1,Yes,15870000,10251.937984496124
+Bengaluru,HSR Layout,3,3,1030,2245,1,2008,2015,Independent House,2,West,Yes,Furnished,9,3,HSR Layout Heights,2,No,9660000,9378.640776699029
+Chennai,Anna Nagar,5,2,3911,6965,3,1990,2012,Builder Floor,3,West,No,Unfurnished,0,4,Anna Nagar Heights,1,Yes,31723000,8111.224750703145
+Delhi,Dwarka,3,4,1596,8187,1,1978,2001,Independent House,0,East,No,Semi-Furnished,10,4,Dwarka Villa,0,Yes,16300000,10213.032581453634
+Delhi,Dwarka,4,4,1934,5273,2,1958,1997,Villa,3,South,No,Furnished,4,3,Dwarka Heights,1,No,19790000,10232.678386763186
+Delhi,Rohini,3,1,3415,3976,2,2005,2019,Apartment,0,South,Yes,Unfurnished,6,2,Rohini Enclave,1,Yes,34460000,10090.775988286969
+Delhi,Dwarka,3,4,969,5906,3,2007,2019,Apartment,2,South,Yes,Furnished,6,2,Dwarka Enclave,1,Yes,10185000,10510.835913312694
+Bengaluru,MG Road,4,4,4686,6052,3,2005,2015,Independent House,0,South,Yes,Unfurnished,10,4,MG Road Residency,2,No,42609000,9092.829705505761
+Mumbai,Bandra,4,2,4391,7033,1,2002,2009,Builder Floor,3,South,No,Unfurnished,9,0,Bandra Heights,1,Yes,53037000,12078.569801867456
+Chennai,Perambur,2,4,2070,4971,1,1974,2016,Builder Floor,2,East,Yes,Semi-Furnished,4,4,Perambur Heights,3,No,16870000,8149.758454106281
+Chennai,Anna Nagar,3,3,4743,8281,3,1992,1998,Apartment,3,West,No,Furnished,8,4,Anna Nagar Residency,3,No,38364000,8088.551549652119
+Bengaluru,MG Road,3,1,1017,2767,1,1952,2003,Builder Floor,3,North,No,Unfurnished,9,0,MG Road Enclave,3,Yes,9448000,9290.06882989184
+Delhi,Vasant Kunj,5,4,1237,4491,2,1965,1986,Independent House,3,West,Yes,Semi-Furnished,3,4,Vasant Kunj Enclave,2,No,12835000,10375.909458367018
+Bengaluru,MG Road,2,1,3696,4013,1,1953,1971,Villa,2,East,Yes,Unfurnished,6,1,MG Road Villa,1,No,33454000,9051.406926406926
+Mumbai,Powai,4,2,3498,9512,1,2001,2010,Apartment,3,South,Yes,Unfurnished,2,4,Powai Heights,3,No,42326000,12100.057175528873
+Pune,Hinjewadi,3,2,1063,2641,1,2005,0,Apartment,0,North,No,Furnished,2,3,Hinjewadi Enclave,1,Yes,9405500,8848.071495766699
+Delhi,Saket,2,2,3397,9758,2,1956,1990,Builder Floor,1,North,Yes,Furnished,7,4,Saket Heights,0,Yes,34320000,10103.032087135707
+Bengaluru,Indiranagar,2,1,933,9080,2,1976,2000,Builder Floor,3,North,No,Furnished,7,5,Indiranagar Heights,1,No,8657000,9278.670953912111
+Chennai,Adyar,4,2,1772,4269,1,1972,2013,Builder Floor,0,East,No,Semi-Furnished,9,4,Adyar Heights,1,No,14471000,8166.47855530474
+Mumbai,Bandra,5,1,4690,4928,3,2015,2016,Apartment,2,North,Yes,Furnished,5,1,Bandra Residency,0,Yes,56770000,12104.477611940298
+Bengaluru,Indiranagar,4,2,1053,6813,3,2020,2024,Villa,3,West,No,Unfurnished,6,1,Indiranagar Enclave,1,Yes,9862000,9365.622032288698
+Bengaluru,MG Road,1,3,1657,5079,3,2012,2017,Independent House,3,East,No,Unfurnished,1,4,MG Road Villa,3,Yes,15208000,9178.032589016295
+Pune,Viman Nagar,3,1,3981,5401,1,2015,2018,Independent House,2,East,No,Furnished,1,1,Viman Nagar Enclave,3,Yes,34208500,8592.941471991962
+Bengaluru,Koramangala,1,2,3344,6441,1,1990,1996,Builder Floor,2,North,No,Furnished,7,4,Koramangala Enclave,1,Yes,30366000,9080.741626794259
+Chennai,Adyar,5,2,4619,6450,1,2021,2022,Builder Floor,3,West,No,Semi-Furnished,3,1,Adyar Heights,3,No,37327000,8081.186403983546
+Mumbai,Juhu,4,1,1316,8784,1,1991,2014,Apartment,0,East,Yes,Unfurnished,9,0,Juhu Villa,2,Yes,16147000,12269.756838905774
+Chennai,T Nagar,5,1,3063,8395,1,1958,2017,Builder Floor,3,East,No,Semi-Furnished,5,3,T Nagar Heights,2,No,24834000,8107.737512242899
+Pune,Kothrud,4,3,4023,8114,3,1965,2017,Villa,0,North,Yes,Furnished,0,1,Kothrud Heights,2,No,34675500,8619.3139448173
+Delhi,Rohini,1,2,3321,7774,1,1956,1988,Builder Floor,0,North,No,Furnished,4,2,Rohini Villa,2,Yes,33495000,10085.817524841916
+Delhi,Lajpat Nagar,4,1,1334,6615,1,2024,2024,Independent House,0,South,No,Unfurnished,7,2,Lajpat Nagar Enclave,3,Yes,13685000,10258.620689655172
+Mumbai,Juhu,3,1,3191,7816,1,1976,2019,Builder Floor,0,West,Yes,Furnished,0,5,Juhu Residency,3,No,38637000,12108.116577875275
+Delhi,Vasant Kunj,1,3,2009,8727,3,2017,2024,Villa,2,West,Yes,Unfurnished,1,1,Vasant Kunj Residency,2,No,20345000,10126.92882030861
+Chennai,Perambur,5,2,3578,5167,1,1985,2011,Apartment,2,North,Yes,Semi-Furnished,1,5,Perambur Heights,1,Yes,29044000,8117.384013415316
+Chennai,Velachery,3,1,4201,9673,3,2007,2017,Villa,0,North,No,Semi-Furnished,3,1,Velachery Villa,3,No,33893000,8067.840990240419
+Mumbai,Borivali,3,3,1101,1956,3,1998,2020,Independent House,1,East,Yes,Semi-Furnished,2,4,Borivali Enclave,3,No,13582000,12336.05812897366
+Mumbai,Andheri,2,1,2098,3091,1,1954,1987,Apartment,0,North,No,Furnished,9,5,Andheri Villa,3,No,25446000,12128.693994280267
+Mumbai,Bandra,3,4,1985,3436,1,1994,2011,Villa,0,North,Yes,Unfurnished,9,3,Bandra Enclave,1,Yes,24200000,12191.435768261965
+Bengaluru,Whitefield,2,2,3021,6800,1,1951,2010,Independent House,2,North,Yes,Semi-Furnished,1,1,Whitefield Heights,2,No,27424000,9077.788811651772
+Pune,Kothrud,4,2,4171,5117,1,1952,2023,Villa,1,South,Yes,Furnished,1,2,Kothrud Enclave,3,No,35878500,8601.894030208583
+Bengaluru,HSR Layout,3,4,2376,5410,2,1951,1995,Villa,2,West,Yes,Semi-Furnished,10,4,HSR Layout Heights,1,No,21734000,9147.306397306398
+Delhi,Rohini,3,4,553,4606,3,2005,2015,Apartment,0,South,No,Unfurnished,1,2,Rohini Villa,1,No,5875000,10623.869801084991
+Bengaluru,Indiranagar,4,4,2563,5146,1,1955,2020,Villa,0,West,No,Unfurnished,5,2,Indiranagar Heights,0,No,23407000,9132.657042528288
+Delhi,Vasant Kunj,2,3,4872,6254,2,2012,2015,Builder Floor,2,North,No,Furnished,3,2,Vasant Kunj Heights,0,No,49025000,10062.6026272578
+Bengaluru,Whitefield,4,3,305,1172,2,1967,1988,Villa,1,North,No,Furnished,3,3,Whitefield Heights,2,Yes,3230000,10590.16393442623
+Mumbai,Borivali,3,2,3464,6975,2,1962,1994,Villa,2,South,No,Unfurnished,5,4,Borivali Residency,1,No,41833000,12076.501154734411
+Delhi,Vasant Kunj,5,2,2766,5314,1,1988,2023,Independent House,1,West,No,Furnished,2,4,Vasant Kunj Villa,2,No,28095000,10157.266811279826
+Chennai,Adyar,4,4,3744,7154,2,1953,2023,Builder Floor,3,North,Yes,Unfurnished,4,1,Adyar Enclave,1,No,30352000,8106.8376068376065
+Mumbai,Borivali,2,4,348,7980,3,2008,2008,Builder Floor,0,East,Yes,Semi-Furnished,9,0,Borivali Enclave,3,No,4526000,13005.747126436781
+Mumbai,Andheri,5,1,1979,6258,1,2021,2025,Independent House,1,South,Yes,Semi-Furnished,10,2,Andheri Heights,3,Yes,24168000,12212.2283981809
+Mumbai,Andheri,1,2,1291,9857,1,1981,1993,Builder Floor,3,North,No,Semi-Furnished,0,0,Andheri Enclave,3,No,15667000,12135.553834237026
+Delhi,Rohini,5,3,3897,9338,3,1965,1991,Apartment,0,South,Yes,Unfurnished,10,1,Rohini Residency,1,No,39410000,10112.907364639466
+Chennai,Adyar,3,1,4338,7397,3,1985,2009,Independent House,0,West,No,Semi-Furnished,2,0,Adyar Enclave,3,Yes,35039000,8077.224527431997
+Pune,Baner,1,3,579,7911,1,1995,2002,Independent House,3,East,Yes,Furnished,5,4,Baner Residency,2,No,5211500,9000.863557858376
+Pune,Kothrud,2,2,3182,8605,3,2022,2023,Independent House,1,East,No,Semi-Furnished,1,5,Kothrud Villa,3,No,27312000,8583.280955373979
+Pune,Hinjewadi,5,3,1360,6719,3,2024,2024,Independent House,0,North,Yes,Unfurnished,2,1,Hinjewadi Heights,0,No,11985000,8812.5
+Chennai,Adyar,2,2,1163,4063,3,1999,2022,Independent House,0,North,No,Furnished,0,5,Adyar Heights,3,No,9644000,8292.347377472055
+Pune,Kothrud,2,3,1181,8595,2,1967,2006,Apartment,1,East,No,Semi-Furnished,10,2,Kothrud Residency,1,Yes,10333500,8749.7883149873
+Chennai,Perambur,2,1,498,2124,1,1954,1970,Builder Floor,2,West,Yes,Semi-Furnished,2,5,Perambur Villa,1,Yes,4224000,8481.927710843374
+Pune,Baner,5,3,3220,8336,3,1967,2017,Builder Floor,3,West,No,Furnished,9,0,Baner Residency,2,Yes,27925000,8672.360248447205
+Mumbai,Borivali,2,1,4728,7488,1,1978,1995,Villa,3,East,Yes,Furnished,4,0,Borivali Residency,2,No,57016000,12059.22165820643
+Pune,Kothrud,5,1,4158,6362,3,1953,1956,Villa,3,East,Yes,Semi-Furnished,0,1,Kothrud Residency,2,Yes,35788000,8607.022607022607
+Delhi,Vasant Kunj,1,1,3133,3762,2,1960,2020,Apartment,2,North,Yes,Furnished,7,4,Vasant Kunj Residency,2,No,31580000,10079.79572294925
+Chennai,Adyar,2,1,753,1234,1,2018,2023,Builder Floor,3,North,No,Semi-Furnished,2,3,Adyar Villa,1,Yes,6239000,8285.524568393093
+Chennai,T Nagar,5,3,3181,4817,2,2005,2005,Apartment,1,North,Yes,Furnished,6,5,T Nagar Heights,0,Yes,25978000,8166.614272241433
+Mumbai,Andheri,1,2,3892,5421,2,1955,1994,Villa,1,East,Yes,Unfurnished,6,3,Andheri Heights,0,Yes,46929000,12057.810894141829
+Bengaluru,HSR Layout,2,4,3224,5078,2,1988,2010,Villa,1,East,No,Unfurnished,8,4,HSR Layout Heights,0,No,29276000,9080.645161290322
+Chennai,Perambur,4,3,942,4327,1,2016,2018,Villa,1,North,No,Unfurnished,2,0,Perambur Residency,3,No,7891000,8376.857749469214
+Mumbai,Andheri,4,1,2514,4841,3,1999,2007,Builder Floor,0,East,No,Semi-Furnished,0,3,Andheri Villa,3,Yes,30553000,12153.142402545744
+Delhi,Rohini,4,2,3831,8243,1,1989,1990,Villa,0,East,No,Unfurnished,3,0,Rohini Enclave,3,No,38635000,10084.834246932916
+Mumbai,Andheri,5,4,2654,9736,3,2009,2021,Villa,1,West,No,Unfurnished,3,1,Andheri Heights,2,No,32308000,12173.323285606632
+Mumbai,Bandra,5,3,3065,7793,2,1954,1988,Villa,2,East,Yes,Furnished,4,4,Bandra Enclave,2,Yes,37340000,12182.707993474714
+Chennai,Anna Nagar,1,4,372,8064,1,1995,2024,Apartment,3,North,Yes,Semi-Furnished,9,4,Anna Nagar Enclave,0,No,3191000,8577.956989247312
+Delhi,Saket,3,3,4354,5446,1,1972,1980,Builder Floor,1,North,Yes,Furnished,10,4,Saket Villa,2,Yes,43980000,10101.056499770326
+Pune,Hinjewadi,1,3,2408,2590,3,1995,1996,Apartment,2,North,Yes,Unfurnished,7,0,Hinjewadi Heights,1,Yes,20758000,8620.431893687708
+Bengaluru,HSR Layout,3,4,884,7921,2,1968,1968,Villa,2,East,No,Unfurnished,5,3,HSR Layout Enclave,0,Yes,8316000,9407.239819004524
+Bengaluru,Whitefield,3,2,509,2299,3,1977,1996,Villa,1,West,Yes,Unfurnished,2,3,Whitefield Heights,0,Yes,4926000,9677.799607072691
+Pune,Aundh,5,4,4715,5758,3,1956,2015,Independent House,2,East,Yes,Unfurnished,4,1,Aundh Enclave,1,No,40547500,8599.68186638388
+Delhi,Vasant Kunj,3,1,2274,5969,3,2002,2012,Builder Floor,2,North,No,Unfurnished,7,4,Vasant Kunj Residency,3,No,23025000,10125.32981530343
+Delhi,Lajpat Nagar,2,2,3639,9211,3,1967,2004,Villa,2,East,No,Furnished,1,3,Lajpat Nagar Villa,1,No,36700000,10085.188238527067
+Delhi,Rohini,4,1,1666,3695,2,1983,2017,Independent House,0,South,Yes,Semi-Furnished,0,5,Rohini Residency,0,Yes,17005000,10207.082833133254
+Pune,Aundh,4,4,3202,4296,2,2021,2021,Villa,0,East,No,Unfurnished,9,4,Aundh Heights,0,Yes,27627000,8628.044971892567
+Bengaluru,MG Road,4,4,3869,6288,2,1967,2012,Apartment,0,South,Yes,Unfurnished,9,2,MG Road Villa,3,No,35251000,9111.139829413285
+Chennai,Velachery,5,3,1093,4948,2,2013,2017,Builder Floor,3,East,No,Semi-Furnished,5,1,Velachery Residency,0,Yes,9174000,8393.412625800549
+Chennai,Perambur,3,3,1114,6854,2,1971,1977,Villa,2,West,No,Furnished,2,2,Perambur Enclave,0,Yes,9317000,8363.554757630161
+Bengaluru,Koramangala,1,2,4823,9040,1,1953,1957,Apartment,0,West,Yes,Semi-Furnished,3,2,Koramangala Villa,3,Yes,43657000,9051.834957495335
+Chennai,Adyar,1,1,3940,7531,2,1983,1987,Apartment,2,North,No,Furnished,3,5,Adyar Heights,2,Yes,31795000,8069.796954314721
+Pune,Viman Nagar,3,4,4501,5157,3,1990,1991,Independent House,0,East,Yes,Unfurnished,10,5,Viman Nagar Heights,0,Yes,38663500,8589.980004443458
+Delhi,Lajpat Nagar,4,2,1902,4125,2,1969,1999,Apartment,3,East,Yes,Furnished,10,0,Lajpat Nagar Residency,0,No,19420000,10210.304942166142
+Mumbai,Borivali,5,2,1759,2444,2,1983,2021,Independent House,1,East,No,Unfurnished,10,1,Borivali Enclave,1,No,21473000,12207.504263786243
+Chennai,Anna Nagar,4,3,4751,8741,2,1962,1989,Builder Floor,2,West,No,Semi-Furnished,3,5,Anna Nagar Villa,0,Yes,38388000,8079.983161439697
+Chennai,Adyar,1,3,3561,9384,1,2011,2025,Independent House,1,North,No,Semi-Furnished,8,1,Adyar Villa,0,No,28648000,8044.931199101376
+Bengaluru,Indiranagar,4,4,3920,7453,2,1983,1985,Villa,3,South,No,Unfurnished,0,2,Indiranagar Villa,3,Yes,35735000,9116.07142857143
+Pune,Hinjewadi,5,2,1203,6654,1,2019,0,Builder Floor,3,North,No,Semi-Furnished,8,0,Hinjewadi Heights,1,No,10570500,8786.783042394016
+Pune,Hinjewadi,2,4,2178,4605,1,1997,2006,Independent House,1,South,Yes,Furnished,0,4,Hinjewadi Heights,3,No,18898000,8676.767676767677
+Mumbai,Bandra,3,3,498,4316,3,1981,1982,Villa,0,West,No,Furnished,4,0,Bandra Heights,0,No,6351000,12753.012048192772
+Mumbai,Andheri,5,2,1082,7540,1,1989,2008,Independent House,0,East,No,Semi-Furnished,3,0,Andheri Enclave,3,No,13359000,12346.580406654344
+Bengaluru,MG Road,1,2,3628,8273,2,2011,2019,Apartment,3,North,No,Unfurnished,6,2,MG Road Heights,3,Yes,32897000,9067.530319735391
+Pune,Kothrud,4,2,3962,7041,2,2022,0,Villa,2,South,Yes,Furnished,8,1,Kothrud Residency,3,Yes,34172000,8624.936900555274
+Mumbai,Bandra,4,4,4587,9278,1,1957,2019,Villa,3,East,No,Furnished,0,2,Bandra Villa,0,No,55459000,12090.473076084587
+Delhi,Lajpat Nagar,4,4,2864,8255,1,1991,2019,Independent House,0,North,No,Unfurnished,1,3,Lajpat Nagar Residency,0,Yes,29030000,10136.173184357542
+Pune,Kothrud,2,2,3884,4865,1,2004,2018,Apartment,3,South,No,Semi-Furnished,0,2,Kothrud Heights,3,No,33239000,8557.929969104016
+Bengaluru,HSR Layout,3,3,4918,6327,1,1987,2019,Apartment,2,East,No,Semi-Furnished,3,2,HSR Layout Residency,1,No,44537000,9055.91703944693
+Mumbai,Juhu,4,2,1531,9289,1,1950,1988,Apartment,1,North,No,Semi-Furnished,1,0,Juhu Villa,1,Yes,18717000,12225.342913128674
+Bengaluru,HSR Layout,2,3,415,3621,2,1986,2012,Villa,2,West,No,Unfurnished,8,5,HSR Layout Residency,0,Yes,4015000,9674.698795180722
+Mumbai,Bandra,3,2,2453,7120,1,1966,2016,Independent House,2,East,No,Furnished,2,0,Bandra Residency,1,Yes,29806000,12150.835711373828
+Pune,Hinjewadi,2,2,4195,4247,2,1959,1964,Apartment,3,West,No,Semi-Furnished,4,4,Hinjewadi Heights,1,No,35872500,8551.251489868891
+Chennai,Anna Nagar,4,3,2853,9773,3,1990,2022,Builder Floor,1,South,No,Unfurnished,2,3,Anna Nagar Villa,3,No,23219000,8138.45075359271
+Mumbai,Powai,4,3,1758,2222,2,2009,2019,Independent House,1,South,No,Semi-Furnished,2,5,Powai Heights,1,No,21441000,12196.245733788395
+Bengaluru,HSR Layout,2,1,2842,5582,1,1997,2025,Villa,0,East,Yes,Unfurnished,4,5,HSR Layout Villa,3,Yes,25848000,9095.003518648839
+Bengaluru,Indiranagar,1,1,4156,9183,3,2008,2022,Apartment,3,North,Yes,Semi-Furnished,0,4,Indiranagar Residency,1,Yes,37634000,9055.341674687199
+Mumbai,Borivali,1,1,3932,9204,3,1957,1996,Builder Floor,2,South,Yes,Semi-Furnished,10,2,Borivali Residency,2,Yes,47429000,12062.309257375382
+Chennai,Anna Nagar,1,1,1880,8688,3,1968,2013,Villa,0,South,No,Furnished,4,4,Anna Nagar Residency,3,Yes,15350000,8164.893617021276
+Mumbai,Juhu,3,3,1264,6908,2,2022,0,Independent House,0,North,Yes,Furnished,1,1,Juhu Enclave,0,Yes,15598000,12340.189873417721
+Mumbai,Bandra,3,4,965,5057,2,1974,2020,Apartment,2,North,No,Unfurnished,4,1,Bandra Enclave,1,No,11905000,12336.787564766839
+Chennai,Velachery,2,3,1932,3432,2,1983,2010,Villa,0,West,No,Unfurnished,5,2,Velachery Villa,1,Yes,15751000,8152.691511387164
+Pune,Baner,2,2,3854,6745,3,1986,1998,Villa,2,North,Yes,Semi-Furnished,3,3,Baner Enclave,0,Yes,33054000,8576.54385054489
+Pune,Hinjewadi,4,2,4127,8984,2,1997,2014,Independent House,0,East,Yes,Unfurnished,5,0,Hinjewadi Residency,3,No,35449500,8589.653501332687
+Bengaluru,Indiranagar,1,2,3232,5791,1,2009,2025,Apartment,0,West,No,Unfurnished,9,5,Indiranagar Villa,3,No,29263000,9054.14603960396
+Delhi,Saket,3,3,4253,9861,2,1988,1989,Apartment,0,West,No,Semi-Furnished,9,3,Saket Heights,1,Yes,42875000,10081.119209969433
+Bengaluru,HSR Layout,5,2,4952,6145,1,1992,1994,Builder Floor,2,South,No,Semi-Furnished,6,1,HSR Layout Villa,0,Yes,44948000,9076.736672051697
+Delhi,Rohini,3,3,958,4032,1,1976,2002,Builder Floor,1,South,No,Furnished,7,1,Rohini Enclave,0,No,9915000,10349.686847599165
+Pune,Baner,2,4,3382,7228,3,1981,1986,Independent House,1,East,Yes,Semi-Furnished,5,2,Baner Villa,3,Yes,29147000,8618.273211117681
+Bengaluru,MG Road,5,1,2116,9420,3,1972,2020,Apartment,2,East,No,Unfurnished,0,4,MG Road Villa,0,Yes,19434000,9184.310018903592
+Delhi,Vasant Kunj,2,1,2030,4553,2,1961,2003,Independent House,1,West,Yes,Semi-Furnished,4,3,Vasant Kunj Villa,0,No,20495000,10096.059113300493
+Chennai,Velachery,2,4,4538,5459,2,1960,2003,Builder Floor,3,North,Yes,Semi-Furnished,2,4,Velachery Villa,3,Yes,36684000,8083.737329219921
+Chennai,Anna Nagar,4,1,2781,6312,2,1964,2001,Independent House,2,West,No,Unfurnished,5,0,Anna Nagar Residency,3,No,22563000,8113.26860841424
+Mumbai,Bandra,1,3,2412,4080,3,2008,2020,Builder Floor,3,East,Yes,Furnished,7,3,Bandra Enclave,0,No,29244000,12124.378109452737
+Bengaluru,MG Road,3,3,492,9434,2,1972,1989,Villa,3,North,No,Semi-Furnished,4,5,MG Road Heights,0,No,4708000,9569.105691056911
+Mumbai,Powai,4,2,1735,3162,3,1962,1977,Apartment,3,West,No,Semi-Furnished,7,5,Powai Residency,3,Yes,21235000,12239.193083573487
+Mumbai,Juhu,3,1,1502,3208,2,2015,2025,Builder Floor,2,East,No,Semi-Furnished,0,1,Juhu Enclave,0,No,18244000,12146.47137150466
+Mumbai,Bandra,5,3,2783,7875,3,2019,2021,Builder Floor,2,West,Yes,Semi-Furnished,4,5,Bandra Residency,2,Yes,33901000,12181.458857348185
+Pune,Baner,2,3,2533,2624,2,1976,1976,Independent House,1,East,No,Semi-Furnished,9,5,Baner Enclave,0,Yes,21810500,8610.540860639558
+Delhi,Dwarka,3,2,822,5587,3,2008,2025,Independent House,2,West,No,Unfurnished,0,2,Dwarka Enclave,2,No,8520000,10364.963503649635
+Chennai,Velachery,4,4,2025,6435,3,1971,2013,Independent House,2,West,Yes,Unfurnished,9,0,Velachery Villa,2,Yes,16685000,8239.506172839507
+Delhi,Lajpat Nagar,3,3,2690,8891,2,2007,2020,Builder Floor,1,South,No,Unfurnished,6,3,Lajpat Nagar Heights,2,No,27210000,10115.241635687733
+Delhi,Vasant Kunj,5,2,3400,8423,1,1962,2011,Apartment,1,North,No,Furnished,2,5,Vasant Kunj Villa,3,No,34450000,10132.35294117647
+Delhi,Vasant Kunj,5,3,2916,9277,2,1963,2002,Independent House,1,West,No,Semi-Furnished,4,3,Vasant Kunj Residency,1,No,29555000,10135.459533607682
+Bengaluru,Whitefield,5,3,4101,9526,1,1962,2010,Independent House,3,West,Yes,Unfurnished,0,4,Whitefield Residency,1,Yes,37359000,9109.729334308706
+Pune,Aundh,4,1,2962,8007,1,1971,2006,Independent House,0,East,Yes,Unfurnished,9,5,Aundh Villa,1,Yes,25517000,8614.78730587441
+Chennai,Adyar,2,2,4168,5854,2,1966,1983,Builder Floor,0,South,No,Semi-Furnished,3,5,Adyar Villa,1,Yes,33609000,8063.579654510557
+Chennai,Perambur,1,3,1604,5665,2,1958,0,Builder Floor,3,West,No,Furnished,6,2,Perambur Heights,0,No,13087000,8158.977556109726
+Chennai,T Nagar,3,4,626,6629,2,2015,2024,Independent House,3,North,Yes,Furnished,4,4,T Nagar Heights,1,No,5433000,8678.91373801917
+Chennai,Adyar,2,2,4253,6024,2,1962,2003,Builder Floor,3,West,Yes,Semi-Furnished,5,2,Adyar Villa,2,No,34279000,8059.957676933929
+Bengaluru,HSR Layout,3,1,1447,3922,3,1986,1986,Apartment,2,East,No,Semi-Furnished,2,4,HSR Layout Enclave,3,No,13308000,9196.959225984796
+Bengaluru,Koramangala,2,2,2694,9782,2,1982,2021,Apartment,0,South,No,Furnished,9,0,Koramangala Enclave,2,No,24551000,9113.214550853749
+Chennai,Perambur,2,3,1576,9835,2,2016,2020,Independent House,3,South,No,Furnished,7,3,Perambur Heights,0,No,12913000,8193.527918781725
+Delhi,Saket,2,2,1529,6138,3,1965,2005,Apartment,2,West,No,Unfurnished,10,0,Saket Residency,1,No,15525000,10153.695225637672
+Mumbai,Borivali,1,3,4456,5056,2,2020,2023,Builder Floor,0,West,Yes,Furnished,4,5,Borivali Residency,1,Yes,53817000,12077.4236983842
+Chennai,Velachery,1,3,4821,7144,1,1974,2019,Builder Floor,1,East,Yes,Furnished,3,1,Velachery Villa,3,Yes,38923000,8073.636175067413
+Pune,Kothrud,3,1,1909,5877,1,2006,2007,Independent House,1,North,Yes,Unfurnished,7,2,Kothrud Heights,3,Yes,16546500,8667.627029858564
+Chennai,Velachery,5,4,304,4478,2,1984,2014,Apartment,2,West,No,Unfurnished,4,2,Velachery Residency,2,No,2872000,9447.368421052632
+Pune,Aundh,3,4,1213,4247,2,1950,1989,Independent House,3,South,Yes,Furnished,6,5,Aundh Enclave,0,No,10720500,8838.00494641385
+Bengaluru,HSR Layout,2,2,1190,5037,1,1989,2020,Villa,2,West,Yes,Unfurnished,4,4,HSR Layout Residency,1,No,10930000,9184.873949579833
+Delhi,Rohini,4,2,1593,4217,2,2016,2022,Independent House,2,South,No,Semi-Furnished,4,2,Rohini Residency,2,No,16260000,10207.156308851225
+Bengaluru,Indiranagar,4,3,3784,8448,2,2003,0,Independent House,0,West,No,Unfurnished,2,3,Indiranagar Enclave,0,Yes,34436000,9100.422832980972
+Delhi,Saket,3,3,493,5816,2,1998,2007,Apartment,1,West,No,Furnished,1,1,Saket Residency,2,No,5315000,10780.933062880325
+Pune,Baner,1,4,4289,6385,2,2025,2025,Builder Floor,0,North,No,Semi-Furnished,8,2,Baner Villa,2,Yes,36746500,8567.614828631382
+Chennai,Velachery,1,3,3689,4982,1,2025,2025,Apartment,0,West,Yes,Semi-Furnished,9,4,Velachery Enclave,2,Yes,29777000,8071.835185687178
+Delhi,Dwarka,3,3,3952,5761,1,1991,2019,Apartment,3,East,No,Furnished,10,5,Dwarka Enclave,2,Yes,39935000,10105.01012145749
+Delhi,Dwarka,4,4,3546,7580,1,2017,0,Villa,0,West,Yes,Unfurnished,5,4,Dwarka Villa,2,No,35855000,10111.393119007333
+Mumbai,Andheri,5,1,4873,5843,3,1970,2020,Builder Floor,3,South,Yes,Unfurnished,6,2,Andheri Villa,3,Yes,58936000,12094.397701621177
+Bengaluru,Whitefield,2,3,4019,8392,3,2005,0,Independent House,2,North,No,Furnished,0,1,Whitefield Enclave,3,Yes,36591000,9104.503607862653
+Bengaluru,Koramangala,5,3,4661,8460,3,1975,2023,Villa,1,South,Yes,Furnished,4,1,Koramangala Heights,0,Yes,42499000,9118.00042909247
+Delhi,Lajpat Nagar,3,1,2982,5615,1,1976,1987,Villa,1,West,No,Furnished,3,2,Lajpat Nagar Heights,1,No,30110000,10097.250167672702
+Mumbai,Borivali,1,4,2008,5174,1,2007,2020,Independent House,1,South,No,Unfurnished,1,0,Borivali Residency,0,Yes,24336000,12119.521912350598
+Delhi,Dwarka,4,3,2895,6345,1,1976,1980,Villa,3,East,Yes,Semi-Furnished,0,0,Dwarka Villa,3,No,29330000,10131.26079447323
+Mumbai,Juhu,3,3,834,7997,3,1988,2001,Builder Floor,3,West,Yes,Semi-Furnished,10,2,Juhu Heights,1,Yes,10398000,12467.625899280576
+Delhi,Lajpat Nagar,1,2,4548,5873,1,2010,2010,Builder Floor,1,East,No,Unfurnished,6,1,Lajpat Nagar Villa,1,Yes,45675000,10042.87598944591
+Pune,Hinjewadi,2,3,1196,3906,1,2013,2015,Villa,3,East,No,Unfurnished,5,0,Hinjewadi Heights,2,Yes,10456000,8742.47491638796
+Chennai,T Nagar,2,4,680,9568,2,2017,2018,Apartment,0,North,No,Furnished,1,3,T Nagar Heights,0,No,5775000,8492.64705882353
+Chennai,Anna Nagar,5,4,1401,1462,2,2010,2024,Villa,1,East,No,Unfurnished,10,5,Anna Nagar Heights,3,No,11663000,8324.768022840828
+Pune,Hinjewadi,2,2,4516,5629,1,1978,2019,Builder Floor,0,West,No,Unfurnished,1,1,Hinjewadi Residency,2,Yes,38646000,8557.573073516387
+Bengaluru,Indiranagar,4,3,1378,6801,2,1997,2017,Apartment,0,West,Yes,Furnished,2,0,Indiranagar Residency,0,Yes,12882000,9348.330914368651
+Delhi,Vasant Kunj,3,1,4986,8974,2,1994,2005,Independent House,3,South,No,Unfurnished,4,4,Vasant Kunj Villa,0,No,50080000,10044.1235459286
+Pune,Viman Nagar,3,2,2391,5234,2,2020,2022,Builder Floor,2,East,Yes,Semi-Furnished,6,5,Viman Nagar Heights,1,Yes,20663500,8642.19991635299
+Delhi,Vasant Kunj,1,1,4809,7281,1,1994,2012,Independent House,3,North,Yes,Semi-Furnished,8,1,Vasant Kunj Residency,1,Yes,48280000,10039.509253483053
+Delhi,Saket,5,2,4911,9307,3,1956,2023,Villa,1,South,No,Furnished,1,5,Saket Residency,1,Yes,49620000,10103.848503359804
+Pune,Aundh,4,2,2580,3030,2,1987,2010,Independent House,3,West,No,Furnished,4,0,Aundh Heights,2,No,22335000,8656.976744186046
+Delhi,Lajpat Nagar,5,1,785,7558,1,1968,1997,Apartment,1,West,Yes,Unfurnished,6,3,Lajpat Nagar Residency,1,No,8190000,10433.121019108281
+Mumbai,Bandra,3,2,3588,4649,3,2024,2025,Apartment,1,West,Yes,Unfurnished,4,2,Bandra Heights,0,No,43351000,12082.21850613155
+Pune,Kothrud,5,4,2202,7662,2,1988,1994,Independent House,1,North,No,Semi-Furnished,0,3,Kothrud Enclave,0,No,19127000,8686.194368755676
+Chennai,Perambur,2,4,2684,4574,3,1963,1973,Villa,1,West,No,Semi-Furnished,0,5,Perambur Heights,2,No,21782000,8115.4992548435175
+Bengaluru,HSR Layout,3,4,2358,5329,1,1951,1962,Independent House,1,West,Yes,Unfurnished,6,5,HSR Layout Enclave,0,No,21537000,9133.587786259543
+Pune,Aundh,5,4,4551,7735,1,1963,1974,Builder Floor,0,South,No,Unfurnished,10,5,Aundh Villa,3,Yes,39168500,8606.569984618765
+Bengaluru,MG Road,4,1,3566,8761,3,2005,2025,Builder Floor,1,South,Yes,Unfurnished,5,0,MG Road Enclave,3,Yes,32504000,9114.97476163769
+Chennai,Adyar,3,3,3186,5273,2,2007,2007,Villa,3,East,Yes,Furnished,8,4,Adyar Enclave,3,No,25913000,8133.3961079723795
+Delhi,Vasant Kunj,1,3,3181,8280,3,1979,1998,Villa,0,North,No,Semi-Furnished,9,3,Vasant Kunj Residency,3,Yes,32105000,10092.738132662686
+Bengaluru,MG Road,3,3,3886,6897,1,1971,1990,Builder Floor,0,South,No,Unfurnished,10,4,MG Road Enclave,1,No,35249000,9070.76685537828
+Pune,Kothrud,2,1,1041,7720,2,1968,2012,Villa,2,West,Yes,Semi-Furnished,1,5,Kothrud Enclave,0,No,9043500,8687.319884726225
+Delhi,Vasant Kunj,1,2,4789,6108,3,1985,1985,Independent House,1,South,Yes,Furnished,7,5,Vasant Kunj Residency,1,Yes,48225000,10069.951973272082
+Bengaluru,Koramangala,1,4,3895,7340,3,2020,2023,Apartment,3,South,No,Unfurnished,9,3,Koramangala Enclave,2,No,35315000,9066.752246469832
+Chennai,Adyar,3,2,2922,7398,2,1959,1975,Villa,1,South,Yes,Unfurnished,7,4,Adyar Enclave,0,Yes,23701000,8111.225188227241
+Bengaluru,HSR Layout,2,4,2504,7258,1,2008,2021,Independent House,3,North,Yes,Furnished,8,3,HSR Layout Heights,2,No,22906000,9147.76357827476
+Delhi,Dwarka,3,1,2561,7278,2,1953,2014,Independent House,1,West,Yes,Unfurnished,7,2,Dwarka Enclave,2,Yes,25935000,10126.903553299493
+Pune,Aundh,4,2,4720,9577,2,1950,1955,Villa,0,North,Yes,Unfurnished,6,5,Aundh Residency,1,Yes,40510000,8582.627118644068
+Pune,Hinjewadi,2,1,4354,5382,2,1961,1972,Independent House,3,West,No,Unfurnished,7,1,Hinjewadi Enclave,1,Yes,37244000,8553.97335783188
+Bengaluru,Indiranagar,2,4,2364,6507,1,1973,1988,Independent House,1,South,No,Unfurnished,10,0,Indiranagar Enclave,3,Yes,21611000,9141.7089678511
+Pune,Viman Nagar,1,1,4863,5397,3,1997,1999,Apartment,0,North,Yes,Semi-Furnished,6,2,Viman Nagar Heights,2,Yes,41580500,8550.380423606826
+Delhi,Rohini,5,4,1789,6223,1,1994,1999,Apartment,2,South,No,Unfurnished,2,4,Rohini Residency,3,Yes,18375000,10271.101173840134
+Pune,Kothrud,5,1,2853,5290,1,1994,2004,Apartment,0,West,Yes,Unfurnished,2,4,Kothrud Enclave,3,No,24620500,8629.68804766912
+Chennai,T Nagar,5,1,3071,5138,2,1968,1982,Independent House,1,West,Yes,Semi-Furnished,0,3,T Nagar Heights,0,No,24913000,8112.34125691957
+Pune,Aundh,5,4,4775,6471,2,1991,1998,Independent House,1,East,No,Semi-Furnished,6,3,Aundh Heights,3,Yes,41092500,8605.759162303664
+Chennai,T Nagar,3,4,3485,6040,2,1986,1988,Builder Floor,1,North,No,Unfurnished,9,4,T Nagar Residency,2,Yes,28270000,8111.908177905309
+Pune,Kothrud,1,3,3453,5045,2,2018,0,Independent House,1,East,Yes,Furnished,1,3,Kothrud Residency,1,No,29645500,8585.432956849118
+Mumbai,Bandra,4,2,4978,5155,1,1998,2003,Builder Floor,2,North,Yes,Unfurnished,5,1,Bandra Villa,1,No,60056000,12064.28284451587
+Chennai,T Nagar,2,2,2316,7459,3,1983,2009,Villa,1,East,No,Unfurnished,0,3,T Nagar Villa,3,No,18793000,8114.421416234888
+Delhi,Vasant Kunj,3,1,3539,3931,3,2007,2010,Apartment,0,North,Yes,Furnished,7,0,Vasant Kunj Residency,2,Yes,35810000,10118.677592540265
+Bengaluru,MG Road,3,3,2632,9690,3,1983,1988,Builder Floor,3,South,Yes,Unfurnished,7,1,MG Road Residency,0,No,24013000,9123.480243161095
+Chennai,T Nagar,1,2,611,7019,1,1960,1967,Apartment,3,East,No,Unfurnished,2,3,T Nagar Heights,1,Yes,5083000,8319.148936170213
+Bengaluru,Whitefield,5,1,1551,7193,2,1972,1993,Independent House,1,North,No,Semi-Furnished,2,2,Whitefield Heights,1,Yes,14344000,9248.22695035461
+Delhi,Saket,4,1,3908,4526,1,2017,2020,Apartment,1,East,Yes,Furnished,10,0,Saket Villa,0,Yes,39480000,10102.354145342886
+Bengaluru,Indiranagar,1,2,1150,5028,1,1998,0,Builder Floor,3,North,Yes,Unfurnished,0,4,Indiranagar Heights,0,No,10505000,9134.782608695652
+Pune,Baner,3,4,3983,5979,3,2012,2020,Villa,2,West,No,Furnished,7,4,Baner Enclave,1,Yes,34325500,8618.00150640221
+Bengaluru,Koramangala,4,3,1613,7693,3,1952,2006,Villa,1,North,No,Semi-Furnished,8,1,Koramangala Villa,1,No,14882000,9226.286422814632
+Delhi,Vasant Kunj,4,4,4073,7828,2,1999,2012,Villa,2,East,No,Furnished,8,1,Vasant Kunj Residency,1,Yes,41230000,10122.759636631476
+Pune,Hinjewadi,5,3,4095,8635,2,1997,2016,Villa,1,West,Yes,Semi-Furnished,1,4,Hinjewadi Villa,2,No,35242500,8606.227106227107
+Mumbai,Bandra,2,3,4819,6152,3,1999,2014,Independent House,1,West,Yes,Unfurnished,3,3,Bandra Residency,2,Yes,58183000,12073.66673583731
+Chennai,Perambur,2,2,3669,6311,2,1981,1988,Independent House,2,North,Yes,Furnished,1,0,Perambur Heights,0,No,29652000,8081.766148814391
+Mumbai,Juhu,3,2,1533,5072,2,1958,2003,Villa,3,West,No,Unfurnished,2,2,Juhu Enclave,0,Yes,18696000,12195.694716242662
+Delhi,Rohini,4,1,4660,9775,2,1970,2004,Independent House,2,South,Yes,Unfurnished,2,3,Rohini Heights,0,Yes,46945000,10074.034334763948
+Chennai,Anna Nagar,4,4,1696,2072,3,1996,2024,Independent House,1,West,Yes,Semi-Furnished,10,4,Anna Nagar Enclave,2,Yes,14053000,8285.966981132075
+Bengaluru,Whitefield,2,2,2758,8357,2,1969,1975,Apartment,2,East,Yes,Semi-Furnished,9,3,Whitefield Heights,3,Yes,25142000,9116.026105873822
+Bengaluru,Indiranagar,2,3,4563,4805,2,1990,1999,Builder Floor,1,East,No,Semi-Furnished,6,2,Indiranagar Heights,2,No,41327000,9056.980056980057
+Mumbai,Juhu,5,1,1370,1594,3,2023,0,Villa,3,South,No,Semi-Furnished,6,0,Juhu Enclave,3,No,16825000,12281.021897810218
+Bengaluru,HSR Layout,4,4,3102,4236,2,1983,2017,Apartment,3,East,No,Furnished,7,5,HSR Layout Heights,2,Yes,28433000,9166.021921341071
+Mumbai,Bandra,1,2,909,3860,2,1958,1976,Apartment,0,North,Yes,Unfurnished,0,5,Bandra Enclave,0,Yes,11133000,12247.524752475247
+Pune,Baner,3,1,1299,2269,3,1967,1978,Builder Floor,1,North,Yes,Furnished,6,5,Baner Residency,1,Yes,11446500,8811.778290993072
+Mumbai,Borivali,3,2,4199,5865,3,2013,2021,Apartment,3,East,Yes,Semi-Furnished,2,4,Borivali Heights,0,Yes,50733000,12082.16241962372
+Delhi,Saket,2,2,1315,2606,1,1973,1992,Apartment,1,West,No,Unfurnished,6,4,Saket Enclave,1,No,13345000,10148.288973384031
+Bengaluru,Indiranagar,2,1,2361,4716,1,1958,1964,Builder Floor,3,East,Yes,Unfurnished,6,0,Indiranagar Villa,0,Yes,21474000,9095.298602287166
+Bengaluru,HSR Layout,3,1,4962,7161,3,1990,2017,Villa,3,East,No,Semi-Furnished,7,2,HSR Layout Residency,1,Yes,44963000,9061.467150342603
+Mumbai,Juhu,4,4,4081,6788,2,2009,2022,Independent House,1,South,No,Semi-Furnished,0,1,Juhu Enclave,3,Yes,49427000,12111.492281303603
+Chennai,Adyar,1,4,1715,4239,3,1973,1985,Builder Floor,0,West,No,Furnished,4,2,Adyar Residency,0,No,14025000,8177.842565597668
+Chennai,Velachery,3,3,2165,3771,2,2013,2018,Independent House,1,West,Yes,Semi-Furnished,1,0,Velachery Enclave,3,No,17670000,8161.662817551963
+Delhi,Rohini,5,4,2072,5532,2,1951,1989,Apartment,2,East,No,Unfurnished,1,4,Rohini Residency,2,No,21160000,10212.355212355213
+Bengaluru,Koramangala,3,4,817,1157,2,1997,2009,Apartment,1,East,Yes,Semi-Furnished,10,3,Koramangala Enclave,2,No,7718000,9446.756425948592
+Delhi,Rohini,3,2,2241,8953,1,2012,2020,Independent House,0,East,Yes,Semi-Furnished,2,4,Rohini Enclave,0,No,22665000,10113.788487282463
+Chennai,Perambur,3,1,3982,7223,1,1985,1993,Villa,0,West,Yes,Furnished,10,0,Perambur Enclave,2,No,32186000,8082.8729281767955
+Pune,Hinjewadi,3,3,4270,6893,3,2018,2020,Apartment,0,East,Yes,Unfurnished,3,4,Hinjewadi Enclave,1,No,36635000,8579.625292740047
+Chennai,T Nagar,3,3,1973,3203,2,1953,1955,Independent House,0,East,No,Furnished,7,5,T Nagar Villa,1,No,16154000,8187.531677648251
+Bengaluru,Whitefield,3,4,2560,4230,3,2008,2016,Apartment,1,East,Yes,Furnished,0,2,Whitefield Villa,2,Yes,23550000,9199.21875
+Bengaluru,MG Road,5,1,3857,9201,2,2000,2004,Villa,0,East,No,Unfurnished,9,0,MG Road Heights,1,No,35048000,9086.855068706249
+Mumbai,Andheri,2,2,1137,9752,1,1980,1984,Villa,2,East,Yes,Semi-Furnished,5,0,Andheri Villa,3,Yes,13944000,12263.852242744064
+Pune,Baner,4,2,4790,5572,1,2007,2011,Builder Floor,2,South,Yes,Furnished,10,5,Baner Heights,0,Yes,41145000,8589.770354906053
+Chennai,T Nagar,1,2,2205,3505,1,2014,2018,Villa,3,West,Yes,Unfurnished,4,3,T Nagar Heights,3,Yes,17890000,8113.378684807256
+Mumbai,Bandra,5,1,2010,3940,3,2012,0,Villa,0,East,Yes,Semi-Furnished,3,1,Bandra Heights,2,No,24515000,12196.517412935324
+Pune,Viman Nagar,5,4,1609,4961,3,1982,2002,Apartment,2,East,No,Furnished,10,2,Viman Nagar Villa,0,No,14181500,8813.85954008701
+Pune,Aundh,4,2,1814,2787,1,1999,2023,Builder Floor,1,South,No,Unfurnished,10,1,Aundh Enclave,2,No,15729000,8670.893054024256
+Mumbai,Bandra,5,3,2076,6312,1,1989,0,Apartment,1,East,Yes,Semi-Furnished,6,5,Bandra Enclave,3,No,25342000,12207.129094412332
+Pune,Hinjewadi,4,4,4894,9832,2,1981,1984,Builder Floor,0,North,Yes,Furnished,4,0,Hinjewadi Enclave,3,No,42104000,8603.187576624437
+Pune,Hinjewadi,1,1,3315,5128,3,1974,2000,Villa,0,East,No,Unfurnished,0,2,Hinjewadi Heights,0,No,28317500,8542.232277526395
+Delhi,Saket,4,2,1285,1832,2,1972,0,Builder Floor,0,South,No,Unfurnished,8,2,Saket Enclave,0,No,13150000,10233.463035019455
+Mumbai,Bandra,2,1,3556,9160,2,1953,1956,Independent House,3,West,No,Furnished,0,4,Bandra Heights,0,No,42917000,12068.897637795275
+Bengaluru,MG Road,2,3,499,5004,1,1980,2023,Independent House,0,North,No,Unfurnished,7,1,MG Road Heights,2,No,4731000,9480.961923847695
+Mumbai,Powai,3,4,4170,8681,1,1997,2017,Villa,1,East,No,Semi-Furnished,2,4,Powai Villa,2,No,50360000,12076.73860911271
+Bengaluru,Indiranagar,2,4,4742,8132,2,2005,2006,Villa,1,East,No,Unfurnished,7,3,Indiranagar Residency,0,No,42938000,9054.829185997469
+Pune,Hinjewadi,5,3,4725,9958,3,1970,2023,Apartment,1,West,Yes,Semi-Furnished,1,4,Hinjewadi Heights,0,Yes,40637500,8600.5291005291
+Bengaluru,HSR Layout,2,2,3043,7100,1,1991,2013,Independent House,3,South,No,Unfurnished,6,5,HSR Layout Heights,1,No,27582000,9064.081498521196
+Delhi,Rohini,1,1,4356,5588,1,1989,2003,Independent House,2,South,Yes,Furnished,0,0,Rohini Heights,2,Yes,43840000,10064.279155188246
+Delhi,Rohini,1,1,2376,6133,1,2004,2014,Independent House,0,East,No,Semi-Furnished,5,1,Rohini Enclave,3,No,23905000,10061.026936026936
+Pune,Aundh,1,4,558,8799,2,1994,1994,Villa,3,West,Yes,Semi-Furnished,9,4,Aundh Enclave,3,Yes,5073000,9091.397849462366
+Chennai,T Nagar,4,1,4190,6305,3,1961,1970,Apartment,0,West,No,Unfurnished,5,1,T Nagar Villa,0,No,33810000,8069.2124105011935
+Bengaluru,HSR Layout,4,2,3663,4490,1,1966,2002,Builder Floor,3,North,Yes,Semi-Furnished,4,5,HSR Layout Villa,0,No,33272000,9083.265083265083
+Pune,Kothrud,5,4,1724,9175,2,1970,1971,Villa,2,West,Yes,Unfurnished,2,0,Kothrud Residency,3,No,15134000,8778.422273781902
+Delhi,Dwarka,4,2,3386,3795,2,1973,1986,Villa,3,South,No,Unfurnished,1,0,Dwarka Residency,1,Yes,34225000,10107.796810395746
+Pune,Aundh,1,4,4364,7417,3,2005,0,Villa,0,West,No,Furnished,4,3,Aundh Villa,0,Yes,37449000,8581.34738771769
+Mumbai,Juhu,3,4,3587,7791,1,1967,1973,Builder Floor,1,North,Yes,Unfurnished,3,3,Juhu Enclave,2,No,43389000,12096.18065235573
+Mumbai,Bandra,5,4,1249,1950,1,1975,1983,Villa,1,West,Yes,Semi-Furnished,0,4,Bandra Heights,0,No,15403000,12332.26581265012
+Pune,Aundh,1,3,1422,6707,1,2011,2016,Apartment,3,West,No,Furnished,1,1,Aundh Villa,0,Yes,12372000,8700.42194092827
+Delhi,Lajpat Nagar,2,1,4213,8468,1,2022,2022,Apartment,3,East,Yes,Semi-Furnished,6,0,Lajpat Nagar Villa,0,No,42305000,10041.538096368384
+Chennai,T Nagar,2,3,3501,7235,3,1978,2024,Apartment,3,West,Yes,Furnished,9,4,T Nagar Enclave,3,Yes,28453000,8127.106540988289
+Chennai,Perambur,1,4,843,2283,3,1968,2016,Builder Floor,2,East,No,Semi-Furnished,7,5,Perambur Enclave,2,No,7004000,8308.422301304863
+Bengaluru,MG Road,5,4,3462,9716,3,2025,0,Independent House,2,North,No,Semi-Furnished,8,4,MG Road Heights,2,No,31618000,9132.871172732524
+Bengaluru,Indiranagar,5,2,2864,5569,1,2022,2022,Villa,2,South,No,Unfurnished,10,3,Indiranagar Enclave,2,No,26136000,9125.698324022347
+Delhi,Lajpat Nagar,2,3,1856,7534,3,1996,2017,Villa,1,West,Yes,Furnished,4,5,Lajpat Nagar Residency,1,No,18925000,10196.659482758621
+Delhi,Vasant Kunj,3,2,3508,7525,3,1984,2019,Independent House,2,South,No,Unfurnished,1,2,Vasant Kunj Heights,3,No,35395000,10089.794754846067
+Mumbai,Andheri,2,3,4355,8130,3,2024,2024,Independent House,1,East,Yes,Semi-Furnished,10,3,Andheri Heights,3,No,52580000,12073.478760045924
+Chennai,Adyar,1,2,1783,2839,2,1956,1960,Builder Floor,2,North,No,Furnished,1,5,Adyar Villa,1,Yes,14554000,8162.647223780145
+Pune,Kothrud,1,1,3065,8229,3,1985,2002,Independent House,1,South,Yes,Unfurnished,9,4,Kothrud Enclave,2,Yes,26297500,8579.934747145187
+Delhi,Dwarka,5,3,2101,3558,2,1976,2009,Builder Floor,1,North,No,Semi-Furnished,1,0,Dwarka Residency,3,Yes,21485000,10226.082817705854
+Delhi,Vasant Kunj,5,2,1721,5381,2,1963,0,Apartment,2,West,No,Semi-Furnished,3,1,Vasant Kunj Heights,0,No,17560000,10203.370133643231
+Chennai,Anna Nagar,2,4,3414,3652,3,1984,1996,Independent House,3,East,No,Furnished,7,4,Anna Nagar Villa,3,Yes,27762000,8131.810193321617
+Bengaluru,Koramangala,1,4,1679,8348,1,1977,1996,Villa,3,East,Yes,Unfurnished,4,1,Koramangala Villa,3,Yes,15421000,9184.63371054199
+Pune,Hinjewadi,1,4,479,6900,3,1994,2016,Independent House,0,West,No,Unfurnished,7,3,Hinjewadi Heights,3,No,4346500,9074.1127348643
+Bengaluru,Koramangala,3,3,2428,6398,1,1971,1984,Apartment,0,West,No,Furnished,3,0,Koramangala Residency,0,Yes,22237000,9158.566721581548
+Bengaluru,Whitefield,5,3,4011,5281,2,1968,2021,Independent House,2,South,Yes,Semi-Furnished,4,1,Whitefield Heights,1,Yes,36569000,9117.17776115682
+Pune,Kothrud,5,2,2661,7199,2,2004,2008,Apartment,0,South,Yes,Furnished,1,2,Kothrud Residency,0,No,23068500,8669.109357384443
+Pune,Viman Nagar,2,2,4671,6251,1,1951,1991,Apartment,2,North,Yes,Semi-Furnished,2,1,Viman Nagar Heights,3,Yes,40003500,8564.22607578677
+Delhi,Rohini,5,3,2587,6425,1,2008,2012,Builder Floor,1,South,Yes,Furnished,6,1,Rohini Heights,2,No,26360000,10189.40858136838
+Pune,Baner,4,4,4601,8473,3,2016,2020,Independent House,2,West,Yes,Unfurnished,7,1,Baner Heights,1,Yes,39578500,8602.151706150837
+Pune,Viman Nagar,3,1,3678,6862,2,1988,2010,Builder Floor,2,West,Yes,Furnished,3,3,Viman Nagar Residency,3,Yes,31678000,8612.833061446438
+Bengaluru,MG Road,2,2,434,4204,2,1982,2012,Independent House,3,West,No,Furnished,7,1,MG Road Villa,0,Yes,4231000,9748.84792626728
+Delhi,Dwarka,3,3,735,6528,2,1999,2018,Independent House,0,East,No,Unfurnished,8,3,Dwarka Heights,3,Yes,7725000,10510.204081632653
+Bengaluru,Indiranagar,2,3,4451,5860,1,1962,1979,Villa,0,North,Yes,Unfurnished,8,2,Indiranagar Heights,3,No,40339000,9062.907211862503
+Bengaluru,HSR Layout,4,3,2975,5359,2,1956,2021,Builder Floor,3,West,No,Unfurnished,0,5,HSR Layout Heights,1,No,27120000,9115.966386554623
+Bengaluru,MG Road,3,2,1464,4730,1,1999,2006,Independent House,1,North,Yes,Semi-Furnished,0,1,MG Road Residency,3,Yes,13526000,9239.071038251366
+Chennai,Velachery,4,3,2025,2079,1,1970,2023,Builder Floor,2,West,Yes,Furnished,7,1,Velachery Villa,0,Yes,16660000,8227.160493827161
+Chennai,Adyar,5,3,4141,6305,3,2021,2024,Villa,2,South,No,Unfurnished,3,1,Adyar Heights,3,No,33573000,8107.461965708766
+Bengaluru,Indiranagar,5,3,4386,7751,1,2025,2025,Villa,0,South,Yes,Furnished,3,3,Indiranagar Residency,0,No,39934000,9104.879160966711
+Chennai,Anna Nagar,4,3,2750,3464,1,1970,2008,Independent House,0,East,Yes,Semi-Furnished,6,3,Anna Nagar Residency,3,No,22380000,8138.181818181818
+Mumbai,Juhu,3,1,2823,4803,2,2012,2025,Independent House,1,West,No,Furnished,4,1,Juhu Residency,2,Yes,34251000,12132.837407013814
+Pune,Viman Nagar,5,4,978,2677,1,1960,1960,Apartment,3,West,Yes,Unfurnished,10,1,Viman Nagar Heights,0,No,8728000,8924.335378323109
+Delhi,Dwarka,2,3,3304,8914,3,1995,1999,Builder Floor,1,East,No,Furnished,0,4,Dwarka Heights,0,Yes,33415000,10113.498789346248
+Delhi,Rohini,4,4,1180,5609,3,1987,2025,Builder Floor,2,South,Yes,Semi-Furnished,9,2,Rohini Residency,0,No,12205000,10343.22033898305
+Pune,Hinjewadi,3,1,3522,6346,3,1970,2013,Independent House,3,East,No,Semi-Furnished,10,5,Hinjewadi Villa,3,Yes,30272000,8595.11641113004
+Bengaluru,Indiranagar,2,2,4078,5346,3,1969,1970,Builder Floor,0,North,Yes,Furnished,7,1,Indiranagar Residency,0,No,37022000,9078.46983815596
+Bengaluru,Indiranagar,5,2,4245,7861,2,1965,2023,Villa,1,West,Yes,Semi-Furnished,2,3,Indiranagar Residency,2,Yes,38660000,9107.184923439341
+Mumbai,Andheri,3,4,1828,8534,2,2009,2020,Villa,3,South,No,Unfurnished,6,5,Andheri Enclave,1,Yes,22311000,12205.142231947484
+Delhi,Saket,4,1,4288,7078,1,1955,1971,Apartment,3,East,Yes,Unfurnished,2,3,Saket Heights,0,No,43155000,10064.132462686568
+Bengaluru,HSR Layout,3,3,322,2085,2,2014,2016,Apartment,1,East,No,Unfurnished,6,4,HSR Layout Residency,3,Yes,3273000,10164.596273291925
+Chennai,Perambur,5,3,4713,8502,1,1986,2006,Builder Floor,3,North,No,Semi-Furnished,7,4,Perambur Residency,2,Yes,38144000,8093.3587948228305
+Chennai,Adyar,3,1,2179,7704,3,1982,2006,Villa,0,South,Yes,Furnished,7,1,Adyar Villa,0,No,17772000,8156.03487838458
+Mumbai,Andheri,3,4,433,8703,3,1989,1991,Independent House,1,East,Yes,Furnished,6,4,Andheri Enclave,1,Yes,5691000,13143.187066974597
+Mumbai,Borivali,1,3,2311,6292,1,1962,1977,Villa,1,East,No,Semi-Furnished,2,3,Borivali Residency,1,No,27907000,12075.724794461272
+Mumbai,Juhu,3,1,924,3522,1,1950,1979,Builder Floor,2,South,Yes,Semi-Furnished,5,0,Juhu Villa,0,No,11313000,12243.506493506493
+Pune,Viman Nagar,1,3,1053,6890,1,1999,2023,Apartment,2,North,Yes,Furnished,2,1,Viman Nagar Enclave,1,Yes,9275500,8808.641975308641
+Chennai,Adyar,1,3,3488,9737,2,1963,2013,Apartment,1,South,No,Unfurnished,1,5,Adyar Residency,3,No,28129000,8064.506880733945
+Chennai,Adyar,3,2,643,1289,2,1974,0,Villa,0,East,No,Semi-Furnished,0,2,Adyar Villa,0,Yes,5444000,8466.562986003111
+Mumbai,Powai,5,1,1412,9218,2,2020,2023,Villa,0,North,No,Furnished,4,4,Powai Villa,2,Yes,17419000,12336.402266288951
+Mumbai,Andheri,3,2,2415,9147,2,1969,1985,Villa,3,North,No,Furnished,7,2,Andheri Enclave,3,Yes,29400000,12173.91304347826
+Mumbai,Juhu,3,2,1062,3363,3,1962,2007,Builder Floor,0,East,No,Semi-Furnished,1,1,Juhu Residency,0,Yes,13064000,12301.318267419962
+Mumbai,Juhu,3,1,4796,9575,3,2019,2022,Villa,0,West,Yes,Semi-Furnished,6,0,Juhu Enclave,2,Yes,57897000,12071.934945788156
+Delhi,Dwarka,1,1,1175,9039,1,2010,2020,Independent House,0,East,Yes,Unfurnished,8,1,Dwarka Heights,2,Yes,11955000,10174.468085106382
+Delhi,Lajpat Nagar,1,1,4152,5991,3,1966,1975,Apartment,3,North,No,Unfurnished,3,3,Lajpat Nagar Residency,0,No,41660000,10033.718689788055
+Delhi,Lajpat Nagar,4,2,4623,7070,2,1967,1991,Independent House,2,East,Yes,Unfurnished,1,5,Lajpat Nagar Villa,2,No,46585000,10076.789963227342
+Mumbai,Andheri,4,2,2372,8085,1,2023,2023,Builder Floor,1,South,Yes,Furnished,3,5,Andheri Heights,0,No,28844000,12160.202360876898
+Delhi,Rohini,3,1,323,3816,3,1964,2016,Builder Floor,3,North,No,Furnished,7,1,Rohini Residency,0,No,3545000,10975.232198142416
+Bengaluru,MG Road,4,3,3932,9414,1,1968,1980,Independent House,2,South,Yes,Semi-Furnished,7,2,MG Road Villa,0,No,35723000,9085.198372329603
+Mumbai,Borivali,4,2,803,1829,3,2008,2023,Villa,1,West,Yes,Semi-Furnished,2,2,Borivali Enclave,1,No,9996000,12448.318804483188
+Mumbai,Borivali,5,1,4022,6921,2,1978,2005,Apartment,2,West,No,Semi-Furnished,2,3,Borivali Residency,3,Yes,48679000,12103.182496270512
+Mumbai,Bandra,4,4,2093,9913,3,2015,2024,Apartment,0,East,No,Unfurnished,4,5,Bandra Heights,2,No,25526000,12195.891065456282
+Chennai,T Nagar,1,1,2276,9688,2,1982,1996,Apartment,3,North,Yes,Furnished,5,5,T Nagar Villa,2,Yes,18508000,8131.810193321617
+Chennai,Velachery,2,1,2809,8764,2,1982,2025,Villa,1,West,No,Furnished,6,3,Velachery Residency,1,No,22732000,8092.559629761481
+Mumbai,Juhu,3,4,2275,6687,2,2013,2015,Independent House,0,North,Yes,Unfurnished,2,1,Juhu Villa,0,Yes,27685000,12169.23076923077
+Chennai,Anna Nagar,5,1,1140,8419,3,1967,1980,Apartment,1,East,Yes,Furnished,4,0,Anna Nagar Villa,0,No,9560000,8385.964912280702
+Pune,Baner,2,1,3091,5080,3,1965,1969,Villa,1,North,No,Unfurnished,4,4,Baner Residency,0,No,26463500,8561.46878032999
+Delhi,Vasant Kunj,3,1,1026,9328,3,1979,2014,Villa,0,West,No,Semi-Furnished,7,4,Vasant Kunj Residency,0,Yes,10550000,10282.651072124756
+Pune,Kothrud,3,2,1709,4330,1,1955,1976,Apartment,1,South,Yes,Semi-Furnished,7,0,Kothrud Villa,1,Yes,14846500,8687.24400234055
+Mumbai,Andheri,2,3,2754,9642,3,2005,2008,Builder Floor,1,West,No,Furnished,2,2,Andheri Heights,1,No,33388000,12123.456790123457
+Mumbai,Andheri,2,2,899,3467,2,1963,2017,Apartment,1,East,No,Semi-Furnished,2,4,Andheri Residency,3,No,11033000,12272.525027808677
+Delhi,Lajpat Nagar,4,3,2886,5067,3,1977,2022,Builder Floor,1,West,No,Semi-Furnished,8,3,Lajpat Nagar Heights,0,Yes,29260000,10138.600138600139
+Mumbai,Bandra,5,1,4888,8864,2,2024,2025,Apartment,0,South,Yes,Furnished,3,0,Bandra Heights,1,Yes,59141000,12099.222585924714
+Bengaluru,HSR Layout,5,1,2427,4616,2,2020,2020,Apartment,0,West,No,Furnished,2,1,HSR Layout Heights,1,No,22253000,9168.932838895757
+Mumbai,Borivali,5,1,2936,6761,1,1985,2005,Builder Floor,0,North,Yes,Unfurnished,0,5,Borivali Heights,0,No,35557000,12110.694822888283
+Delhi,Lajpat Nagar,1,1,1859,5847,1,2006,2022,Villa,0,North,Yes,Semi-Furnished,5,3,Lajpat Nagar Heights,2,No,18745000,10083.378160301238
+Bengaluru,Koramangala,1,2,4723,8678,2,2012,2019,Builder Floor,1,South,No,Unfurnished,9,0,Koramangala Enclave,3,No,42702000,9041.28731738302
+Mumbai,Powai,4,4,515,1288,3,1956,0,Villa,1,West,No,Unfurnished,5,0,Powai Enclave,2,Yes,6640000,12893.203883495145
+Chennai,Anna Nagar,5,1,2231,5664,1,1984,2015,Apartment,2,East,Yes,Semi-Furnished,4,1,Anna Nagar Villa,0,Yes,18223000,8168.086060062752
+Chennai,T Nagar,4,2,2269,5679,3,2021,2023,Villa,0,South,Yes,Furnished,0,2,T Nagar Heights,0,No,18572000,8185.103569854561
+Bengaluru,HSR Layout,1,1,2443,7617,3,1983,2023,Apartment,3,West,Yes,Unfurnished,3,3,HSR Layout Residency,0,No,22152000,9067.539909946787
+Bengaluru,Koramangala,2,1,1459,8063,3,1987,1996,Villa,3,East,Yes,Furnished,3,3,Koramangala Residency,2,No,13451000,9219.32830705963
+Delhi,Dwarka,3,3,973,8591,1,1999,2007,Independent House,1,East,No,Semi-Furnished,0,1,Dwarka Villa,1,No,10005000,10282.631038026722
+Bengaluru,HSR Layout,2,3,1870,9777,3,1952,1961,Independent House,3,East,No,Semi-Furnished,4,4,HSR Layout Heights,1,Yes,17145000,9168.449197860962
+Bengaluru,Koramangala,5,2,2556,5322,3,1967,1995,Builder Floor,2,North,No,Unfurnished,10,0,Koramangala Enclave,1,Yes,23439000,9170.18779342723
+Delhi,Rohini,3,2,4610,6771,3,1990,1996,Independent House,1,South,Yes,Furnished,1,5,Rohini Villa,3,Yes,46565000,10100.867678958784
+Pune,Kothrud,5,2,2275,7185,1,1975,2005,Apartment,1,West,No,Furnished,0,3,Kothrud Heights,0,Yes,19792500,8700.0
+Pune,Aundh,4,3,3489,4319,2,2014,2019,Builder Floor,0,South,Yes,Furnished,0,4,Aundh Heights,2,No,30116500,8631.842934938377
+Mumbai,Powai,2,1,2302,7991,2,1992,2021,Independent House,2,East,Yes,Unfurnished,6,0,Powai Residency,3,No,27864000,12104.257167680278
+Pune,Viman Nagar,2,1,924,6073,3,1959,1973,Villa,0,East,Yes,Furnished,6,4,Viman Nagar Villa,2,Yes,8224000,8900.432900432901
+Pune,Hinjewadi,4,2,1697,4330,1,2014,2015,Builder Floor,1,West,No,Semi-Furnished,5,3,Hinjewadi Heights,0,No,14704500,8664.997053624042
+Mumbai,Juhu,2,4,651,6711,3,1952,1994,Apartment,3,West,No,Semi-Furnished,0,4,Juhu Heights,0,Yes,8142000,12506.912442396313
+Chennai,T Nagar,1,2,753,9326,1,1996,2007,Independent House,0,North,No,Furnished,10,3,T Nagar Heights,2,Yes,6309000,8378.486055776892
+Mumbai,Bandra,2,3,3089,6053,1,2005,2020,Apartment,3,North,No,Unfurnished,7,3,Bandra Residency,1,No,37293000,12072.83910650696
+Bengaluru,Whitefield,1,2,2790,7382,1,2017,2023,Apartment,2,East,Yes,Semi-Furnished,10,4,Whitefield Residency,3,Yes,25360000,9089.605734767025
+Delhi,Rohini,3,1,737,2465,3,1997,2010,Builder Floor,0,East,Yes,Semi-Furnished,4,4,Rohini Residency,0,No,7635000,10359.565807327
+Bengaluru,HSR Layout,2,4,4992,8488,3,2023,2025,Villa,3,North,No,Furnished,8,2,HSR Layout Villa,1,Yes,45348000,9084.134615384615
+Bengaluru,HSR Layout,1,3,474,8723,2,2022,2025,Apartment,1,South,Yes,Furnished,3,2,HSR Layout Residency,3,No,4591000,9685.654008438818
+Pune,Aundh,1,4,488,9678,2,1969,1993,Builder Floor,3,West,Yes,Unfurnished,7,1,Aundh Residency,2,Yes,4463000,9145.491803278688
+Pune,Aundh,2,3,3263,8639,1,2016,2017,Builder Floor,2,North,No,Semi-Furnished,10,0,Aundh Residency,3,No,27990500,8578.148942690776
+Mumbai,Powai,2,4,3238,7748,3,1968,1994,Villa,0,West,No,Semi-Furnished,6,5,Powai Heights,1,Yes,39201000,12106.547251389748
+Pune,Baner,4,1,1493,4660,3,1990,2025,Villa,0,East,Yes,Semi-Furnished,6,4,Baner Residency,1,No,13020500,8721.031480241125
+Pune,Viman Nagar,1,1,1645,9533,1,1950,0,Independent House,3,West,Yes,Furnished,1,3,Viman Nagar Residency,0,Yes,14232500,8651.975683890578
+Delhi,Lajpat Nagar,3,1,692,1826,2,2017,0,Villa,0,East,Yes,Unfurnished,5,0,Lajpat Nagar Villa,3,Yes,7260000,10491.329479768787
+Pune,Hinjewadi,5,4,3668,8854,1,1956,2002,Apartment,2,East,Yes,Semi-Furnished,7,3,Hinjewadi Enclave,3,Yes,31688000,8639.040348964014
+Mumbai,Borivali,2,4,3672,9222,1,1967,1988,Builder Floor,0,West,No,Semi-Furnished,0,1,Borivali Heights,2,Yes,44384000,12087.14596949891
+Chennai,Perambur,5,3,850,4099,1,1975,2003,Apartment,0,South,No,Semi-Furnished,2,1,Perambur Enclave,3,Yes,7255000,8535.29411764706
+Chennai,Perambur,1,4,387,3794,1,1963,1972,Apartment,0,West,Yes,Furnished,6,1,Perambur Enclave,1,No,3401000,8788.11369509044
+Chennai,Perambur,5,3,3380,4423,1,1977,2004,Builder Floor,2,East,No,Unfurnished,0,5,Perambur Residency,2,Yes,27480000,8130.177514792899
+Delhi,Vasant Kunj,3,1,1074,8188,2,1986,1988,Apartment,3,South,No,Furnished,6,3,Vasant Kunj Heights,1,No,11050000,10288.640595903165
+Chennai,Perambur,2,2,915,1194,1,1961,2022,Apartment,0,South,No,Unfurnished,6,1,Perambur Enclave,3,No,7545000,8245.901639344262
+Delhi,Vasant Kunj,2,2,1241,9733,1,2019,2023,Independent House,0,East,Yes,Unfurnished,7,5,Vasant Kunj Heights,3,No,12660000,10201.450443190975
+Chennai,T Nagar,4,4,800,7447,2,1980,2004,Apartment,0,East,Yes,Semi-Furnished,8,1,T Nagar Heights,1,Yes,6850000,8562.5
+Delhi,Saket,3,2,1006,7500,3,1996,0,Villa,3,North,No,Semi-Furnished,9,1,Saket Heights,1,Yes,10395000,10333.00198807157
+Pune,Hinjewadi,3,4,4041,8958,1,2021,2024,Villa,1,West,No,Unfurnished,0,1,Hinjewadi Residency,0,No,34638500,8571.764414748824
+Mumbai,Powai,2,4,2354,6560,2,1966,1984,Villa,0,North,No,Semi-Furnished,7,5,Powai Villa,0,No,28508000,12110.450297366186
+Mumbai,Juhu,2,2,4756,8096,2,1999,2013,Apartment,1,North,No,Semi-Furnished,6,0,Juhu Heights,3,No,57317000,12051.513877207737
+Pune,Aundh,4,4,4739,6017,3,2023,2025,Independent House,1,South,No,Unfurnished,9,1,Aundh Villa,0,No,40661500,8580.185693184216
+Pune,Kothrud,4,2,2245,5315,1,1984,1984,Villa,3,West,No,Unfurnished,7,4,Kothrud Heights,0,Yes,19412500,8646.993318485524
+Delhi,Saket,5,2,3106,6224,2,1982,1992,Independent House,3,West,Yes,Furnished,5,4,Saket Enclave,1,Yes,31575000,10165.80811332904
+Delhi,Lajpat Nagar,5,3,3506,5376,1,2019,2019,Villa,3,South,No,Furnished,10,5,Lajpat Nagar Enclave,1,No,35510000,10128.351397604107
+Chennai,Velachery,3,4,1673,4538,2,2025,0,Apartment,2,East,Yes,Furnished,8,0,Velachery Villa,2,No,13824000,8263.000597728631
+Mumbai,Borivali,5,3,3464,8090,2,1952,1992,Independent House,2,East,Yes,Furnished,3,2,Borivali Heights,0,Yes,42098000,12153.002309468822
+Chennai,Perambur,4,2,684,3996,3,1992,2006,Villa,0,North,No,Furnished,6,2,Perambur Heights,2,No,5897000,8621.345029239767
+Chennai,T Nagar,3,3,1957,2885,1,1972,1994,Apartment,3,West,Yes,Furnished,6,3,T Nagar Enclave,0,Yes,16066000,8209.504343382729
+Pune,Viman Nagar,2,1,2622,8977,1,1954,1998,Apartment,3,West,Yes,Unfurnished,9,4,Viman Nagar Villa,0,Yes,22512000,8585.812356979404
+Chennai,T Nagar,3,3,1363,5263,3,2017,2024,Villa,3,South,Yes,Semi-Furnished,8,3,T Nagar Villa,0,No,11229000,8238.444607483492
+Pune,Aundh,4,4,4714,8386,2,1988,1997,Apartment,3,East,No,Unfurnished,10,2,Aundh Enclave,3,No,40474000,8585.914297836232
+Bengaluru,HSR Layout,3,2,4412,5517,2,1965,2025,Builder Floor,3,East,Yes,Furnished,0,0,HSR Layout Heights,1,No,40073000,9082.728921124206
+Bengaluru,Koramangala,5,2,895,4818,1,1964,2014,Villa,2,North,Yes,Furnished,5,2,Koramangala Villa,0,Yes,8535000,9536.312849162012
+Chennai,Perambur,2,1,2625,5159,2,2016,2023,Independent House,3,West,Yes,Semi-Furnished,3,3,Perambur Villa,3,No,21240000,8091.428571428572
+Chennai,Velachery,1,2,3300,7571,3,1971,1993,Villa,1,North,Yes,Furnished,8,0,Velachery Residency,1,Yes,26735000,8101.515151515152
+Delhi,Rohini,5,2,358,5402,3,1961,1967,Independent House,0,North,Yes,Semi-Furnished,4,3,Rohini Residency,1,No,3990000,11145.251396648046
+Bengaluru,Whitefield,5,2,4163,7522,3,1961,2018,Apartment,1,East,No,Semi-Furnished,5,2,Whitefield Enclave,2,No,37867000,9096.084554407878
+Delhi,Vasant Kunj,2,1,2965,4181,3,1961,2025,Independent House,3,South,Yes,Semi-Furnished,0,4,Vasant Kunj Residency,3,Yes,29960000,10104.553119730186
+Chennai,Velachery,1,4,2061,3735,2,1977,2012,Apartment,0,East,Yes,Furnished,2,4,Velachery Residency,3,Yes,16893000,8196.50655021834
+Mumbai,Borivali,3,1,2783,4768,3,2020,2020,Apartment,1,East,No,Unfurnished,3,4,Borivali Residency,2,No,33666000,12097.01760689903
+Bengaluru,MG Road,1,4,4093,8182,1,1970,2020,Independent House,2,South,Yes,Unfurnished,5,2,MG Road Enclave,3,Yes,37147000,9075.739066699243
+Delhi,Vasant Kunj,5,4,322,3432,3,1972,1999,Builder Floor,1,North,No,Furnished,10,4,Vasant Kunj Villa,3,Yes,3820000,11863.354037267081
+Delhi,Vasant Kunj,3,2,4873,9174,1,1966,1974,Builder Floor,0,South,No,Semi-Furnished,0,4,Vasant Kunj Residency,1,Yes,49025000,10060.537656474451
+Mumbai,Juhu,5,4,4114,8412,3,2014,2022,Independent House,2,South,No,Unfurnished,8,2,Juhu Residency,1,No,49813000,12108.167233835684
+Mumbai,Andheri,2,1,2578,5102,1,1999,2018,Builder Floor,2,North,No,Furnished,5,1,Andheri Residency,0,Yes,31211000,12106.6718386346
+Delhi,Lajpat Nagar,2,3,496,2061,2,1975,2004,Villa,1,North,Yes,Furnished,9,3,Lajpat Nagar Villa,0,Yes,5340000,10766.129032258064
+Pune,Baner,1,1,1489,8056,1,1969,2014,Apartment,0,South,Yes,Furnished,10,5,Baner Villa,3,No,12901500,8664.5399597045
+Delhi,Dwarka,1,1,1249,3145,2,2001,2003,Apartment,1,North,Yes,Unfurnished,0,3,Dwarka Residency,2,No,12665000,10140.112089671737
+Delhi,Rohini,5,2,603,5463,3,1974,2000,Independent House,2,South,Yes,Unfurnished,2,3,Rohini Enclave,0,Yes,6475000,10737.976782752901
+Bengaluru,Koramangala,1,1,2630,2866,3,2000,2019,Apartment,2,North,No,Furnished,2,4,Koramangala Enclave,3,Yes,23980000,9117.87072243346
+Mumbai,Powai,2,3,3166,9127,2,1958,0,Apartment,2,South,No,Furnished,1,1,Powai Villa,0,Yes,38347000,12112.128869235628
+Bengaluru,Koramangala,4,3,4803,7528,3,1996,2007,Villa,1,South,Yes,Semi-Furnished,1,5,Koramangala Residency,0,Yes,43652000,9088.486362689986
+Chennai,T Nagar,4,1,3264,8345,1,2011,2017,Independent House,2,North,Yes,Unfurnished,9,0,T Nagar Villa,0,No,26387000,8084.2524509803925
+Chennai,Perambur,1,4,2169,3283,1,1986,2018,Builder Floor,2,East,No,Furnished,10,5,Perambur Heights,1,No,17632000,8129.091747349009
+Mumbai,Bandra,1,1,438,6438,2,2013,2021,Independent House,2,West,No,Unfurnished,1,2,Bandra Villa,2,No,5406000,12342.465753424658
+Bengaluru,MG Road,2,2,2358,6336,1,1967,2019,Villa,3,West,Yes,Furnished,0,4,MG Road Heights,0,Yes,21552000,9139.949109414758
+Mumbai,Bandra,1,4,4837,6769,1,2007,2018,Villa,0,West,Yes,Semi-Furnished,8,0,Bandra Heights,0,No,58259000,12044.449038660327
+Chennai,T Nagar,2,1,1186,6851,3,1957,2015,Builder Floor,1,North,No,Semi-Furnished,1,1,T Nagar Heights,3,Yes,9773000,8240.303541315347
+Bengaluru,Whitefield,1,3,3258,7655,2,2012,2015,Apartment,3,South,Yes,Unfurnished,3,0,Whitefield Heights,3,Yes,29622000,9092.08103130755
+Bengaluru,HSR Layout,5,3,3960,7499,3,2004,2022,Villa,3,North,Yes,Furnished,8,0,HSR Layout Enclave,1,Yes,36205000,9142.676767676769
+Pune,Baner,2,4,2382,9299,2,2000,2012,Apartment,0,East,Yes,Unfurnished,3,1,Baner Villa,0,Yes,20582000,8640.63811922754
+Mumbai,Juhu,4,4,3786,4656,2,1992,1992,Builder Floor,0,North,No,Unfurnished,7,5,Juhu Villa,0,No,45792000,12095.087163232964
+Mumbai,Andheri,3,2,4755,9327,1,2022,2023,Builder Floor,2,South,Yes,Semi-Furnished,2,0,Andheri Enclave,0,No,57315000,12053.627760252366
+Pune,Baner,4,4,2132,7490,1,1975,2003,Independent House,0,West,No,Unfurnished,8,5,Baner Enclave,0,No,18462000,8659.474671669794
+Chennai,T Nagar,2,2,4272,6670,1,2012,2018,Villa,1,South,Yes,Semi-Furnished,6,1,T Nagar Residency,2,Yes,34461000,8066.713483146067
+Pune,Baner,1,1,2463,3865,2,1967,1967,Apartment,3,North,No,Unfurnished,2,0,Baner Heights,3,Yes,21150500,8587.291920422249
+Delhi,Dwarka,3,1,4770,5505,1,1997,2017,Independent House,1,North,Yes,Semi-Furnished,0,5,Dwarka Enclave,0,Yes,47975000,10057.651991614255
+Pune,Baner,3,3,4683,5865,1,1965,1992,Villa,1,West,No,Semi-Furnished,0,4,Baner Residency,0,Yes,40115500,8566.19688234038
+Bengaluru,HSR Layout,1,4,4185,6858,2,1961,1983,Apartment,3,North,No,Unfurnished,6,0,HSR Layout Heights,1,No,37890000,9053.763440860215
+Pune,Viman Nagar,2,4,4884,9068,1,2009,2020,Independent House,0,East,Yes,Unfurnished,5,1,Viman Nagar Heights,2,Yes,41859000,8570.63882063882
+Pune,Baner,1,3,3799,4209,2,2020,2024,Apartment,1,West,No,Unfurnished,8,4,Baner Residency,2,No,32501500,8555.27770465912
+Bengaluru,Whitefield,4,4,1788,4237,3,1955,2007,Villa,3,West,Yes,Unfurnished,4,4,Whitefield Villa,0,No,16497000,9226.510067114094
+Chennai,Perambur,3,2,830,8153,1,1969,2003,Villa,0,West,Yes,Furnished,5,4,Perambur Residency,3,No,7015000,8451.807228915663
+Pune,Aundh,2,1,4416,9167,1,1984,2017,Independent House,1,North,No,Furnished,4,3,Aundh Villa,1,No,37776000,8554.347826086956
+Pune,Aundh,1,4,480,1568,1,1988,1991,Apartment,0,South,No,Unfurnished,9,5,Aundh Residency,1,No,4285000,8927.083333333334
+Mumbai,Bandra,2,4,3639,3692,2,1973,1987,Builder Floor,2,East,Yes,Semi-Furnished,5,5,Bandra Heights,1,No,43968000,12082.440230832646
+Bengaluru,Indiranagar,4,2,2447,3517,3,1962,2015,Villa,0,South,No,Semi-Furnished,0,4,Indiranagar Villa,3,Yes,22438000,9169.595422966899
+Chennai,Anna Nagar,1,2,2419,7339,3,2023,0,Builder Floor,3,West,Yes,Furnished,4,0,Anna Nagar Villa,2,No,19652000,8124.018189334436
+Pune,Kothrud,2,3,1813,9392,2,1998,2005,Independent House,1,West,No,Semi-Furnished,8,3,Kothrud Enclave,0,No,15640500,8626.861555432984
+Bengaluru,HSR Layout,3,3,703,2565,1,1967,2012,Apartment,0,West,No,Furnished,6,5,HSR Layout Heights,2,Yes,6742000,9590.327169274538
